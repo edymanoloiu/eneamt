@@ -9,7 +9,7 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 09:17:24 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 14:52:42 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -21,6 +21,15 @@
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[ANM anunță nopți geroase în județul Neamț; Codul galben ține până la 2 decembrie]]></title>
+            <description><![CDATA[ANM a inclus județul Neamț în atenționarea din 29 noiembrie–2 decembrie. Minimele regionale sunt estimate la −18…−10 °C, iar gerul se extinde în nopțile următoare.]]></description>
+            <link>https://eneamt.ro/post/cod-galben-ger-eneamt-29-noiembrie-2-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/cod-galben-ger-eneamt-29-noiembrie-2-decembrie-2026</guid>
+            <category><![CDATA[Știri locale]]></category>
+            <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/cod-galben-ger-eneamt-29-noiembrie-2-decembrie-2026.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Horoscop azi – previziuni zilnice pentru toate zodiile – 29 noiembrie 2026]]></title>
@@ -40,6 +49,15 @@
             <category><![CDATA[Știri locale]]></category>
             <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/neamt-forte-mai-siguranta-minivacanta-1-decembrie-2026.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Rezumatul evenimentelor din județul Neamț - 28 noiembrie 2026]]></title>
+            <description><![CDATA[Pe 28 noiembrie 2026, județul Neamț a fost martor la o serie de evenimente importante, de la deschiderea Târgului de Crăciun la Piatra Neamț, până la controale menite să combată tăierile ilegale de lemne. Detalii despre accidente rutiere și noutăți în educație completează acest rezumat.]]></description>
+            <link>https://eneamt.ro/post/rezumatul-evenimentelor-din-judetul-neamt-28-noiembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/rezumatul-evenimentelor-din-judetul-neamt-28-noiembrie-2026</guid>
+            <category><![CDATA[Azi in Piatra Neamt]]></category>
+            <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Astrele azi: horoscop zilnic complet pentru toate zodiile – 28 noiembrie 2026]]></title>
@@ -181,25 +199,6 @@
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <pubDate>Wed, 25 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ce spun astrele azi? Horoscopul zilei pentru toate zodiile – 26 noiembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 26 noiembrie 2026 Scurtă prezentare: interpretările de mai jos urmează convențiile tradiției astrologice și sunt redactate ca sugestii practice, nu ca predicții absolute. Citiți selectiv și adaptați la contextul personal. Berbec General: În interpretarea astrologică, ziua de azi poate favoriza inițiative moderate: e un moment potrivit pentru a prioritiza sarcinile clare și]]></description>
-            <link>https://eneamt.ro/post/ce-spun-astrele-azi-horoscopul-zilei-pentru-toate-zodiile-26-noiembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/ce-spun-astrele-azi-horoscopul-zilei-pentru-toate-zodiile-26-noiembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Wed, 25 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimente culturale de marcă în Piatra Neamț - 26 noiembrie 2026]]></title>
-            <description><![CDATA[Pe 26 noiembrie 2026, Piatra Neamț a fost gazda unor evenimente culturale deosebite, incluzând deschiderea Târgului de Crăciun și spectacole de teatru. Iată un rezumat al principalelor activități din oraș.]]></description>
-            <link>https://eneamt.ro/post/evenimente-culturale-de-marca-in-piatra-neamt-26-noiembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/evenimente-culturale-de-marca-in-piatra-neamt-26-noiembrie-2026</guid>
-            <category><![CDATA[Evenimente si cultura]]></category>
-            <pubDate>Wed, 25 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
