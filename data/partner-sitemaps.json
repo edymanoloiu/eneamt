@@ -1,11 +1,449 @@
 {
-  "generatedAt": "2026-11-29T09:17:24.874Z",
-  "obliq": [],
-  "mm": [],
-  "legal": [],
-  "sanatate": [],
-  "gospodar": [],
-  "azi": [],
+  "generatedAt": "2026-12-01T08:08:23.943Z",
+  "obliq": [
+    {
+      "title": "Garnitură automată de prag pentru ușă: când ajută și ce verifici la montaj",
+      "link": "https://obliqdesign.ro/post/garnitura-automata-prag-usa-alegere-montaj",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "O garnitură automată de prag coboară la închiderea ușii și poate limita curentul de aer, lumina sau trecerea sunetului. Află ce măsori, ce tip alegi și de ce nu se montează pe o ușă antifoc fără confirmarea sistemului.",
+      "guid": "https://obliqdesign.ro/post/garnitura-automata-prag-usa-alegere-montaj",
+      "creator": "Obliq",
+      "enclosure": {
+        "url": "/images/posts/garnitura-automata-prag-usa.png"
+      }
+    },
+    {
+      "title": "Space Age în amenajări: forme rotunjite, crom și culoare fără decor de film",
+      "link": "https://obliqdesign.ro/post/space-age-amenajari-forme-rotunjite-materiale",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "Stilul Space Age poate funcționa într-un apartament actual prin volume joase, materiale lucioase și o culoare controlată. Vezi ce merită preluat din designul anilor 1950–1970 și unde apar excesele.",
+      "guid": "https://obliqdesign.ro/post/space-age-amenajari-forme-rotunjite-materiale",
+      "creator": "Obliq",
+      "enclosure": {
+        "url": "/images/posts/space-age-amenajari.png"
+      }
+    },
+    {
+      "title": "Încuietoare magnetică pentru ușă de interior: ce verifici la alegere și montaj",
+      "link": "https://obliqdesign.ro/post/incuietoare-magnetica-usa-interior-alegere-montaj",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "O încuietoare magnetică ține limba retrasă cât ușa este deschisă și o cuplează la închidere. Vezi ce trebuie verificat la foaie, toc, funcție, feronerie și reglaj.",
+      "guid": "https://obliqdesign.ro/post/incuietoare-magnetica-usa-interior-alegere-montaj",
+      "creator": "Obliq",
+      "enclosure": {
+        "url": "/images/posts/incuietoare-magnetica-usa-interior.png"
+      }
+    },
+    {
+      "title": "Mașină de tăiat gresie de 100 cm: cum pregătești placa și verifici linia de tăiere",
+      "link": "https://obliqdesign.ro/post/masina-taiat-gresie-100cm-laser-placi-mari",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "O tăietură dreaptă în placă ceramică depinde de aliniere, de o singură trasare și de sprijinul bazei. Află ce verifici la o mașină manuală de 100 cm.",
+      "guid": "https://obliqdesign.ro/post/masina-taiat-gresie-100cm-laser-placi-mari",
+      "creator": "Obliq",
+      "enclosure": {
+        "url": "https://www.scule365.ro/uploads/produse/99990222/f644b621-1795036273.jpg"
+      }
+    },
+    {
+      "title": "Usonian în amenajări: lemn, lumină și mobilier integrat într-un apartament actual",
+      "link": "https://obliqdesign.ro/post/usonian-in-amenajari-apartament-lemn-lumina-mobilier-integrat",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Usonian nu înseamnă să copiezi o casă Frank Lloyd Wright. Vezi ce principii pot fi adaptate într-un apartament: mobilier integrat, orizontale, lumină controlată și materiale puține.",
+      "guid": "https://obliqdesign.ro/post/usonian-in-amenajari-apartament-lemn-lumina-mobilier-integrat",
+      "creator": "Obliq",
+      "enclosure": {
+        "url": "/images/posts/usonian-amenajari-apartament.png"
+      }
+    },
+    {
+      "title": "Fierăstrău pendular de 650 W: panza, curbele și decupajele curate",
+      "link": "https://obliqdesign.ro/post/fierastrau-pendular-650w-panza-curbe-decupaje",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "pubDate": "Sun, 29 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Pentru un decupaj curat contează panza și sprijinul tălpii, nu doar puterea fierăstrăului. Verifică materialul, grosimea și unghiul înainte de tăiere.",
+      "guid": "https://obliqdesign.ro/post/fierastrau-pendular-650w-panza-curbe-decupaje",
+      "creator": "Obliq",
+      "enclosure": {
+        "url": "https://www.scule365.ro/uploads/produse/31200/10139537.jpg"
+      }
+    }
+  ],
+  "mm": [
+    {
+      "title": "Muzeul Nicolae Minovici din București: program, bilete și ce vezi",
+      "link": "https://meritasamergi.ro/post/muzeul-nicolae-minovici-bucuresti-vizitare",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "Programul, biletele și reperele utile pentru o vizită la Muzeul de Artă Populară Dr. Nicolae Minovici, vila neoromânească de la marginea de nord a Bucureștiului.",
+      "guid": "https://meritasamergi.ro/post/muzeul-nicolae-minovici-bucuresti-vizitare",
+      "creator": "Merită să Mergi",
+      "enclosure": {
+        "url": "https://meritasamergi.ro/images/posts/muzeul-nicolae-minovici-bucuresti-vizitare.png"
+      }
+    },
+    {
+      "title": "Salina Slănic Prahova: program, bilete și cum pregătești vizita",
+      "link": "https://meritasamergi.ro/post/salina-slanic-prahova-program-bilete-vizitare",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "Programul publicat pentru decembrie 2026, biletele, transportul în subteran și lucrurile practice de verificat înainte de o vizită la Salina Slănic Prahova.",
+      "guid": "https://meritasamergi.ro/post/salina-slanic-prahova-program-bilete-vizitare",
+      "creator": "Merită să Mergi",
+      "enclosure": {
+        "url": "https://meritasamergi.ro/images/posts/salina-slanic-prahova-program-bilete-vizitare.png"
+      }
+    },
+    {
+      "title": "Biserica Neagră din Brașov: program, bilete și ce verifici înainte de vizită",
+      "link": "https://meritasamergi.ro/post/biserica-neagra-brasov-vizitare",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Ghid practic pentru Biserica Neagră din Brașov: programul de iarnă, tarife, concerte și reperele care merită urmărite în interior.",
+      "guid": "https://meritasamergi.ro/post/biserica-neagra-brasov-vizitare",
+      "creator": "Merită să Mergi",
+      "enclosure": {
+        "url": "https://meritasamergi.ro/images/posts/biserica-neagra-brasov-vizitare.png"
+      }
+    },
+    {
+      "title": "Cele mai frumoase cazări pentru un Crăciun în familie în 2026",
+      "link": "https://meritasamergi.ro/post/cele-mai-frumoase-cazari-pentru-un-craciun-in-familie-in-2026",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Șase hoteluri și pensiuni din România cu pachete de Crăciun 2026 publicate de proprietari: de la Poiana Brașov și Apuseni la Colibița, Bucovina, Maramureș și Mărginimea Sibiului. Ce include fiecare sejur și ce merită verificat înainte de rezervare.",
+      "guid": "https://meritasamergi.ro/post/cele-mai-frumoase-cazari-pentru-un-craciun-in-familie-in-2026",
+      "creator": "Merită să Mergi",
+      "enclosure": {
+        "url": "https://meritasamergi.ro/images/posts/cele-mai-frumoase-cazari-pentru-un-craciun-in-familie-in-2026.webp"
+      }
+    },
+    {
+      "title": "Muzeul Antipa din București: program, bilete și cum planifici o vizită",
+      "link": "https://meritasamergi.ro/post/muzeul-antipa-bucuresti-vizitare",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Programul de iarnă, tarifele publicate și reperele utile pentru o vizită la Muzeul Național de Istorie Naturală „Grigore Antipa” din București.",
+      "guid": "https://meritasamergi.ro/post/muzeul-antipa-bucuresti-vizitare",
+      "creator": "Merită să Mergi",
+      "enclosure": {
+        "url": "https://meritasamergi.ro/images/posts/muzeul-antipa-bucuresti-vizitare.png"
+      }
+    },
+    {
+      "title": "Etichetă pentru bagaj: ce date lași la vedere și ce păstrezi în interior",
+      "link": "https://meritasamergi.ro/post/eticheta-bagaj-date-contact-calatorie",
+      "isoDate": "2026-11-28T00:00:00.000Z",
+      "pubDate": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "O etichetă de bagaj ajută la identificare, dar nu trebuie să devină o listă publică de date personale. Iată ce informații sunt utile, unde le pui și ce faci dacă valiza nu apare pe bandă.",
+      "guid": "https://meritasamergi.ro/post/eticheta-bagaj-date-contact-calatorie",
+      "creator": "Merită să Mergi",
+      "enclosure": {
+        "url": "https://meritasamergi.ro/images/posts/eticheta-bagaj-date-contact-calatorie.png"
+      }
+    }
+  ],
+  "legal": [
+    {
+      "title": "Cum anulezi o debitare directă din cont și când poți cere banii înapoi",
+      "link": "https://ghidullegal.ro/post/anulare-debitare-directa-cont-bancar",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Mandatul de debitare directă poate fi retras pentru plățile viitoare, iar un ordin programat poate fi revocat cel târziu la sfârșitul zilei lucrătoare anterioare debitării. Pentru o sumă deja luată din cont se aplică reguli diferite, în funcție de autorizare.",
+      "guid": "https://ghidullegal.ro/post/anulare-debitare-directa-cont-bancar",
+      "creator": "Ghidul Legal",
+      "enclosure": {
+        "url": "https://ghidullegal.ro/images/posts/anulare-debitare-directa-cont-bancar.webp"
+      }
+    },
+    {
+      "title": "Monitorul Oficial, 30 noiembrie 2026: nu au fost identificate legi sau alte acte noi",
+      "link": "https://ghidullegal.ro/post/ce-acte-normative-au-fost-publicate-azi-30-noiembrie-2026",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "La verificarea din 30 noiembrie 2026, Monitorul Oficial nu afișa nicio ediție nouă a Părții I datată astăzi. Cea mai recentă apariție era nr. 992 din 27 noiembrie 2026.",
+      "guid": "https://ghidullegal.ro/post/ce-acte-normative-au-fost-publicate-azi-30-noiembrie-2026",
+      "creator": "Ghidul Legal",
+      "enclosure": {
+        "url": "https://ghidullegal.ro/images/posts/ai_2026_legal.png"
+      }
+    },
+    {
+      "title": "Monitorul Oficial, 29 noiembrie 2026: nu au fost identificate legi sau alte acte noi",
+      "link": "https://ghidullegal.ro/post/ce-acte-normative-au-fost-publicate-azi-29-noiembrie-2026",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "pubDate": "Sun, 29 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "La verificarea din 29 noiembrie 2026, Monitorul Oficial nu afișa nicio ediție nouă a Părții I datată astăzi. Cea mai recentă apariție era nr. 992 din 27 noiembrie 2026.",
+      "guid": "https://ghidullegal.ro/post/ce-acte-normative-au-fost-publicate-azi-29-noiembrie-2026",
+      "creator": "Ghidul Legal",
+      "enclosure": {
+        "url": "https://ghidullegal.ro/images/posts/ai_2026_legal.png"
+      }
+    },
+    {
+      "title": "Certificatul de viață pentru pensionarii din străinătate: termene și trimitere",
+      "link": "https://ghidullegal.ro/post/certificat-de-viata-pensionari-strainatate-termene",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "pubDate": "Sun, 29 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Pensionarii nerezidenți vizați de procedura CNPP trebuie să transmită certificatul de viață de două ori pe an, până la 31 martie și 30 septembrie. Documentul se semnează în fața unei autorități legale, iar lipsa lui poate suspenda plata pensiei.",
+      "guid": "https://ghidullegal.ro/post/certificat-de-viata-pensionari-strainatate-termene",
+      "creator": "Ghidul Legal",
+      "enclosure": {
+        "url": "https://ghidullegal.ro/images/posts/certificat-de-viata-pensionari-strainatate.webp"
+      }
+    },
+    {
+      "title": "Monitorul Oficial, 28 noiembrie 2026: nu au fost identificate legi sau alte acte noi",
+      "link": "https://ghidullegal.ro/post/ce-acte-normative-au-fost-publicate-azi-28-noiembrie-2026",
+      "isoDate": "2026-11-28T00:00:00.000Z",
+      "pubDate": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "La verificarea din 28 noiembrie 2026, Monitorul Oficial nu afișa nicio ediție nouă a Părții I datată astăzi. Cea mai recentă apariție era nr. 992 din 27 noiembrie 2026.",
+      "guid": "https://ghidullegal.ro/post/ce-acte-normative-au-fost-publicate-azi-28-noiembrie-2026",
+      "creator": "Ghidul Legal",
+      "enclosure": {
+        "url": "https://ghidullegal.ro/images/posts/ai_2026_legal.png"
+      }
+    },
+    {
+      "title": "Concediul pentru însoțirea unui pacient oncologic: cine primește cele 45 de zile",
+      "link": "https://ghidullegal.ro/post/concediu-insotire-pacient-oncologic-45-zile",
+      "isoDate": "2026-11-28T00:00:00.000Z",
+      "pubDate": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "O persoană asigurată poate primi concediu medical pentru a însoți un pacient oncologic adult la intervenții și tratamente. Limita este de 45 de zile calendaristice într-un interval de 12 luni pentru fiecare pacient, iar indemnizația brută este de 85% din baza de calcul.",
+      "guid": "https://ghidullegal.ro/post/concediu-insotire-pacient-oncologic-45-zile",
+      "creator": "Ghidul Legal",
+      "enclosure": {
+        "url": "https://ghidullegal.ro/images/posts/concediu-insotire-pacient-oncologic.webp"
+      }
+    }
+  ],
+  "sanatate": [
+    {
+      "title": "Clinici pediatrice în Târnăveni: două sedii confirmate și ce arată ratingurile",
+      "link": "https://sfaturidesanatate.ro/post/clinici-pediatrice-tarnaveni",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "Secția Pediatrie a Spitalului Municipal și Stilmed publică servicii pentru copii în Târnăveni; ratingurile au volume mici și cer prudență.",
+      "guid": "https://sfaturidesanatate.ro/post/clinici-pediatrice-tarnaveni",
+      "creator": "Sfaturi de sănătate",
+      "enclosure": {
+        "url": "https://sfaturidesanatate.ro/images/posts/clinici-pediatrice-tarnaveni.webp"
+      }
+    },
+    {
+      "title": "Medici pediatri în Târnăveni: cinci nume în programările spitalului și Stilmed",
+      "link": "https://sfaturidesanatate.ro/post/medici-pediatri-tarnaveni",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "Spitalul Municipal publică cinci pediatri în sistemul de programări, iar Stilmed confirmă unul dintre aceștia la sediul privat.",
+      "guid": "https://sfaturidesanatate.ro/post/medici-pediatri-tarnaveni",
+      "creator": "Sfaturi de sănătate",
+      "enclosure": {
+        "url": "https://sfaturidesanatate.ro/images/posts/medici-pediatri-tarnaveni.webp"
+      }
+    },
+    {
+      "title": "Sindromul Sjögren: 9 confuzii despre ochi, gură uscată și analize",
+      "link": "https://sfaturidesanatate.ro/post/sindromul-sjogren-9-confuzii-ochi-gura-uscata-si-analize",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "Uscăciunea nu confirmă singură Sjögren, ANA pozitiv nu este un diagnostic, iar anticorpii negativi nu închid automat investigația. Nouă confuzii explicate.",
+      "guid": "https://sfaturidesanatate.ro/post/sindromul-sjogren-9-confuzii-ochi-gura-uscata-si-analize",
+      "creator": "Sfaturi de sănătate",
+      "enclosure": {
+        "url": "https://sfaturidesanatate.ro/images/posts/sindromul-sjogren-revizuire-simptome.webp"
+      }
+    },
+    {
+      "title": "Clinici pediatrice în Reghin: două sedii confirmate și limitele ratingurilor",
+      "link": "https://sfaturidesanatate.ro/post/clinici-pediatrice-reghin",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Topmed și Spitalul Municipal publică servicii de Pediatrie în Reghin; ambele profiluri Google aveau 3,3/5 la verificare.",
+      "guid": "https://sfaturidesanatate.ro/post/clinici-pediatrice-reghin",
+      "creator": "Sfaturi de sănătate",
+      "enclosure": {
+        "url": "https://sfaturidesanatate.ro/images/posts/clinici-pediatrice-reghin.webp"
+      }
+    },
+    {
+      "title": "Cât de greu trebuie să te antrenezi? Testul conversației și semnele suprasolicitării",
+      "link": "https://sfaturidesanatate.ro/post/intensitatea-antrenamentului-cum-o-evaluezi",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Un antrenament eficient nu trebuie să te epuizeze. Află cum verifici dacă efortul este ușor, moderat sau viguros și când este mai bine să iei o pauză.",
+      "guid": "https://sfaturidesanatate.ro/post/intensitatea-antrenamentului-cum-o-evaluezi",
+      "creator": "Sfaturi de sănătate",
+      "enclosure": {
+        "url": "https://sfaturidesanatate.ro/images/posts/intensitatea-antrenamentului-cum-o-evaluezi.webp"
+      }
+    },
+    {
+      "title": "Medici pediatri în Reghin: 10 nume publicate de spital și Topmed",
+      "link": "https://sfaturidesanatate.ro/post/medici-pediatri-reghin",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Nouă nume apar în echipa Pediatriei Spitalului Municipal, iar Topmed publică un medic specialist la sediul din Reghin.",
+      "guid": "https://sfaturidesanatate.ro/post/medici-pediatri-reghin",
+      "creator": "Sfaturi de sănătate",
+      "enclosure": {
+        "url": "https://sfaturidesanatate.ro/images/posts/medici-pediatri-reghin.webp"
+      }
+    }
+  ],
+  "gospodar": [
+    {
+      "title": "Aerotermă de 2.000 W: priza, distanța față de textile și consumul real",
+      "link": "https://ghidulgospodarului.ro/post/aeroterma-2000w-consum-priza-distanta-siguranta",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "O aerotermă încălzește repede un spațiu mic, dar are nevoie de o priză potrivită și de spațiu liber în jur. Consumul depinde de treapta și timpul efectiv de funcționare.",
+      "guid": "https://ghidulgospodarului.ro/post/aeroterma-2000w-consum-priza-distanta-siguranta",
+      "creator": "Ghidul Gospodarului",
+      "enclosure": {
+        "url": "https://www.scule365.ro/uploads/produse/1767/2914.jpg"
+      }
+    },
+    {
+      "title": "Cum cureți slow cookerul fără să uzi baza electrică",
+      "link": "https://ghidulgospodarului.ro/post/cum-cureti-slow-cookerul-fara-sa-udezi-baza",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "Scoate aparatul din priză, lasă vasul să se răcească și spală separat numai piesele declarate lavabile. Află cum cureți baza, capacul și garnitura fără să forțezi aparatul.",
+      "guid": "https://ghidulgospodarului.ro/post/cum-cureti-slow-cookerul-fara-sa-udezi-baza",
+      "creator": "Ghidul Gospodarului",
+      "enclosure": {
+        "url": "https://ghidulgospodarului.ro/images/posts/cum-cureti-slow-cookerul-fara-sa-udezi-baza.webp"
+      }
+    },
+    {
+      "title": "Cum îngrijești Syngonium iarna fără frunze galbene",
+      "link": "https://ghidulgospodarului.ro/post/cum-ingrijesti-syngonium-iarna-fara-frunze-galbene",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "Ține Syngoniumul la lumină indirectă, udă-l numai după ce se usucă stratul de sus și ferește-l de geamul rece. Află ce verifici înainte de fertilizare sau transplantare.",
+      "guid": "https://ghidulgospodarului.ro/post/cum-ingrijesti-syngonium-iarna-fara-frunze-galbene",
+      "creator": "Ghidul Gospodarului",
+      "enclosure": {
+        "url": "https://ghidulgospodarului.ro/images/posts/cum-ingrijesti-syngonium-iarna-fara-frunze-galbene.webp"
+      }
+    },
+    {
+      "title": "Cum cureți iaurtiera fără să uzi baza electrică",
+      "link": "https://ghidulgospodarului.ro/post/cum-cureti-iaurtiera-fara-sa-udezi-baza-electrica",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Spală borcanele și capacul conform manualului, șterge baza fără să o scufunzi și usucă totul înainte de depozitare. Află ce faci cu laptele vărsat și când oprești aparatul.",
+      "guid": "https://ghidulgospodarului.ro/post/cum-cureti-iaurtiera-fara-sa-udezi-baza-electrica",
+      "creator": "Ghidul Gospodarului",
+      "enclosure": {
+        "url": "https://ghidulgospodarului.ro/images/posts/cum-cureti-iaurtiera-fara-sa-udezi-baza-electrica.webp"
+      }
+    },
+    {
+      "title": "Cum îngrijești zambila în ghiveci după înflorire",
+      "link": "https://ghidulgospodarului.ro/post/cum-ingrijesti-zambila-in-ghiveci-dupa-inflorire",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Taie tija trecută, păstrează frunzele până se îngălbenesc și nu îneca bulbul. Află când uzi, unde ții ghiveciul și de ce zambila poate înflori mai modest anul viitor.",
+      "guid": "https://ghidulgospodarului.ro/post/cum-ingrijesti-zambila-in-ghiveci-dupa-inflorire",
+      "creator": "Ghidul Gospodarului",
+      "enclosure": {
+        "url": "https://ghidulgospodarului.ro/images/posts/cum-ingrijesti-zambila-in-ghiveci-dupa-inflorire.webp"
+      }
+    },
+    {
+      "title": "Presostat electronic pentru pompă: reglajul de pornire și protecția la lipsa apei",
+      "link": "https://ghidulgospodarului.ro/post/presostat-electronic-pompa-apa-reglaj-protectie",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Un prescontrol nu repară o pompă subdimensionată. Verifică puterea admisă, sensul de montaj, amorsarea și reglajul presiunii de pornire înainte de conectare.",
+      "guid": "https://ghidulgospodarului.ro/post/presostat-electronic-pompa-apa-reglaj-protectie",
+      "creator": "Ghidul Gospodarului",
+      "enclosure": {
+        "url": "https://www.scule365.ro/uploads/produse/31196/10139885.jpg"
+      }
+    }
+  ],
+  "azi": [
+    {
+      "title": "Cremă de brânză de vaci cu castravete, mărar și za’atar",
+      "link": "https://azicemancam.ro/post/crema-de-branza-de-vaci-cu-castravete-marar-si-zaatar",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Brânză de vaci bine scursă, castravete stors și mărar într-o cremă rece pentru crackers. Se face în 15 minute și nu devine apoasă dacă pregătești separat castravetele.",
+      "guid": "https://azicemancam.ro/post/crema-de-branza-de-vaci-cu-castravete-marar-si-zaatar",
+      "creator": "Azi ce mâncăm",
+      "enclosure": {
+        "url": "/images/posts/crema-de-branza-de-vaci-cu-castravete-marar-si-zaatar.webp"
+      }
+    },
+    {
+      "title": "Paste scurte cu broccoli, hamsii, lămâie și pesmet, gata în 25 de minute",
+      "link": "https://azicemancam.ro/post/paste-scurte-cu-broccoli-hamsii-lamaie-si-pesmet-in-25-de-minute",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Paste scurte, broccoli fraged, hamsii care se topesc în ulei și pesmet crocant. O cină pentru două persoane, făcută cu apa de la paste și fără sos greu.",
+      "guid": "https://azicemancam.ro/post/paste-scurte-cu-broccoli-hamsii-lamaie-si-pesmet-in-25-de-minute",
+      "creator": "Azi ce mâncăm",
+      "enclosure": {
+        "url": "/images/posts/paste-scurte-cu-broccoli-hamsii-lamaie-si-pesmet-in-25-de-minute.webp"
+      }
+    },
+    {
+      "title": "Biban de mare cu praz copt, portocală și sos de unt alb",
+      "link": "https://azicemancam.ro/post/biban-de-mare-cu-praz-copt-portocala-si-sos-de-unt-alb",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "pubDate": "Sun, 29 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "File de biban cu pielea crocantă, praz copt până devine dulce și un sos scurt de unt alb, aromat discret cu portocală. O farfurie pentru două persoane, cu pași care pot fi sincronizați acasă.",
+      "guid": "https://azicemancam.ro/post/biban-de-mare-cu-praz-copt-portocala-si-sos-de-unt-alb",
+      "creator": "Azi ce mâncăm",
+      "enclosure": {
+        "url": "/images/posts/biban-de-mare-cu-praz-copt-portocala-si-sos-de-unt-alb.webp"
+      }
+    },
+    {
+      "title": "Mămăligă moale cu somon și mazăre pentru copii",
+      "link": "https://azicemancam.ro/post/mamaliga-moale-cu-somon-si-mazare-pentru-copii",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "pubDate": "Sun, 29 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Mămăligă fină, somon gătit blând și mazăre foarte bine fiartă, pentru două porții care pot fi ajustate după textura potrivită copilului. Rețeta explică verificarea oaselor, răcirea și păstrarea.",
+      "guid": "https://azicemancam.ro/post/mamaliga-moale-cu-somon-si-mazare-pentru-copii",
+      "creator": "Azi ce mâncăm",
+      "enclosure": {
+        "url": "/images/posts/mamaliga-moale-cu-somon-si-mazare-pentru-copii.webp"
+      }
+    },
+    {
+      "title": "Mașină de tocat carne manuală din fontă: asamblarea, răcirea și curățarea",
+      "link": "https://azicemancam.ro/post/masina-tocat-carne-manuala-fonta-curatare-asamblare",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "pubDate": "Sun, 29 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "O mașină manuală de tocat lucrează mai curat când carnea este rece, cuțitul și sita sunt montate corect, iar piesele sunt spălate și uscate imediat după folosire.",
+      "guid": "https://azicemancam.ro/post/masina-tocat-carne-manuala-fonta-curatare-asamblare",
+      "creator": "Azi ce mâncăm",
+      "enclosure": {
+        "url": "https://www.scule365.ro/uploads/produse/99990185/b65bd7dd-1794506684.jpg"
+      }
+    },
+    {
+      "title": "Migdale coapte cu rozmarin, lămâie și boia afumată",
+      "link": "https://azicemancam.ro/post/migdale-coapte-cu-rozmarin-lamaie-si-boia-afumata",
+      "isoDate": "2026-11-28T00:00:00.000Z",
+      "pubDate": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Migdale rumenite ușor, cu rozmarin, coajă de lămâie și un strat discret de boia afumată. O gustare sărată care se face într-o singură tavă și se păstrează crocantă.",
+      "guid": "https://azicemancam.ro/post/migdale-coapte-cu-rozmarin-lamaie-si-boia-afumata",
+      "creator": "Azi ce mâncăm",
+      "enclosure": {
+        "url": "/images/posts/migdale-coapte-cu-rozmarin-lamaie-si-boia-afumata.webp"
+      }
+    }
+  ],
   "cm": [
     {
       "title": "Trapă sau plafon panoramic la mașina second-hand în 2026: ce verifici la drenaje, cheder, mecanism și infiltrații",
@@ -62,5 +500,126 @@
       "creator": null
     }
   ],
-  "pc": []
+  "pc": [
+    {
+      "title": "Canada semnalează un atac cibernetic cu AI vizând infrastructura guvernamentală, serviciile publice afectate temporar",
+      "link": "https://painesicirc.ro/post/canada-semnaleaza-un-atac-cibernetic-cu-ai-vizand-infrastructura-guvernamentala-serviciile-publice-afectate-temporar",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "Guvernul canadian a detectat un atac cibernetic asistat de inteligență artificială desfășurat pe parcursul mai multor săptămâni asupra rețelelor sale informatice, iar pentru protejarea sistemelor unele site-uri și servicii publice vor fi temporar indisponibile, fără a se confirma încă responsabilii sau pierderea de date.",
+      "guid": "https://painesicirc.ro/post/canada-semnaleaza-un-atac-cibernetic-cu-ai-vizand-infrastructura-guvernamentala-serviciile-publice-afectate-temporar",
+      "creator": null,
+      "enclosure": {
+        "url": "https://images.pexels.com/photos/38486967/pexels-photo-38486967.jpeg"
+      }
+    },
+    {
+      "title": "Peste nouă milioane de țigarete ridicate într-un dosar DIICOT din Dolj",
+      "link": "https://painesicirc.ro/post/diicot-pielesti-peste-noua-milioane-tigarete-arestari",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "DIICOT anunță 9.019.920 de țigarete indisponibilizate în Pielești. Un judecător de la Tribunalul Dolj a dispus arestarea preventivă a 12 inculpați.",
+      "guid": "https://painesicirc.ro/post/diicot-pielesti-peste-noua-milioane-tigarete-arestari",
+      "creator": null,
+      "enclosure": {
+        "url": "https://painesicirc.ro/images/posts/diicot-pielesti-peste-noua-milioane-tigarete-arestari.webp"
+      }
+    },
+    {
+      "title": "AFM deschide pe 15 decembrie înscrierile pentru proiecte de apă și canalizare",
+      "link": "https://painesicirc.ro/post/afm-program-apa-canal-inscrieri-15-30-decembrie-2026",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Autoritățile locale pot depune câte un proiect până la 30 decembrie. Bugetul anunțat este de 2,27 miliarde lei.",
+      "guid": "https://painesicirc.ro/post/afm-program-apa-canal-inscrieri-15-30-decembrie-2026",
+      "creator": null,
+      "enclosure": {
+        "url": "https://painesicirc.ro/images/posts/afm-program-apa-canal-inscrieri-15-30-decembrie-2026.webp"
+      }
+    },
+    {
+      "title": "ANM: coduri galbene pentru vreme geroasă și rafale de până la 70 km/h în Dobrogea și zonele sud-estice",
+      "link": "https://painesicirc.ro/post/anm-coduri-galbene-pentru-vreme-geroasa-si-rafale-de-pana-la-70-km-h-in-dobrogea-si-zonele-sud-estice",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "- Administrația Națională de Meteorologie (ANM) a emis, în perioade din 28–29 noiembrie 2026, atenționări de cod galben pentru vreme deosebit de rece, ninsori viscolite și intensificări ale vântului. - Zone vizate: Dobrogea continentală și litoralul, sudul Moldovei și cea mai mar",
+      "guid": "https://painesicirc.ro/post/anm-coduri-galbene-pentru-vreme-geroasa-si-rafale-de-pana-la-70-km-h-in-dobrogea-si-zonele-sud-estice",
+      "creator": null,
+      "enclosure": {
+        "url": "https://painesicirc.ro/images/posts/anm-coduri-galbene-pentru-vreme-geroasa-si-rafale-de-pana-la-70-km-h-in-dobrogea-si-zonele-sud-estice_master.webp"
+      }
+    },
+    {
+      "title": "Arzător cu trei inele pentru ceaun: ce verifici înainte de gătitul în aer liber",
+      "link": "https://painesicirc.ro/post/arzator-gaz-3-inele-ceaun-siguranta",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Un arzător pentru ceaun se folosește numai afară, pe teren stabil și cu racordul de gaz verificat. Cele trei inele ajută la controlul flăcării, nu elimină regulile de siguranță.",
+      "guid": "https://painesicirc.ro/post/arzator-gaz-3-inele-ceaun-siguranta",
+      "creator": null,
+      "enclosure": {
+        "url": "https://www.scule365.ro/uploads/produse/99990198/e11bd29e-1794505009.webp"
+      }
+    },
+    {
+      "title": "Autobuz STB a acroşat mai multe autoturisme pe Şoseaua Mihai Bravu; şoferul transportat la spital (Bucureşti, 30 noiembrie 2026)",
+      "link": "https://painesicirc.ro/post/autobuz-stb-a-acrosat-mai-multe-autoturisme-pe-soseaua-mihai-bravu-soferul-transportat-la-spital-bucuresti-30-noiembrie-2026",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "- Un autobuz al Societăţii de Transport Bucureşti (STB) a lovit gardul de protecţie al liniei de tramvai şi mai multe maşini parcate pe Şoseaua Mihai Bravu. - Incidentul a avut loc luni, 30 noiembrie 2026, în jurul orei 09:30, în apropierea intersecţiei cu Calea Vitan. - Conform",
+      "guid": "https://painesicirc.ro/post/autobuz-stb-a-acrosat-mai-multe-autoturisme-pe-soseaua-mihai-bravu-soferul-transportat-la-spital-bucuresti-30-noiembrie-2026",
+      "creator": null,
+      "enclosure": {
+        "url": "https://painesicirc.ro/images/posts/autobuz-stb-a-acrosat-mai-multe-autoturisme-pe-soseaua-mihai-bravu-soferul-transportat-la-spital-bucuresti-30-noiembrie-2026_master.webp"
+      }
+    },
+    {
+      "title": "Autocar cu 22 de cetăţeni români s-a răsturnat lângă Malko Târnovo (Bulgaria); nicio victimă gravă anunţată (noaptea 29–30 noiembrie 2026)",
+      "link": "https://painesicirc.ro/post/autocar-cu-22-de-cetateni-romani-s-a-rasturnat-langa-malko-tarnovo-bulgaria-nicio-victima-grava-anuntata-noaptea-2930-noiembrie-2026",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "- În noaptea de 29 spre 30 noiembrie 2026, un autocar turistic cu numere româneşti s-a răsturnat pe drumul Malko Târnovo – Burgas, la aproximativ 1 km de intersecţia spre localitatea Brăşlian (Brashlyan). - În vehicul se aflau 22 de cetăţeni români care se întorceau din Turcia. -",
+      "guid": "https://painesicirc.ro/post/autocar-cu-22-de-cetateni-romani-s-a-rasturnat-langa-malko-tarnovo-bulgaria-nicio-victima-grava-anuntata-noaptea-2930-noiembrie-2026",
+      "creator": null,
+      "enclosure": {
+        "url": "https://painesicirc.ro/images/posts/autocar-cu-22-de-cetateni-romani-s-a-rasturnat-langa-malko-tarnovo-bulgaria-nicio-victima-grava-anuntata-noaptea-2930-noiembrie-2026_master.webp"
+      }
+    },
+    {
+      "title": "Baschet: România — Danemarca 80-84 (după prelungiri) în precalificările EuroBasket 2029 (Timișoara, 29 noiembrie 2026)",
+      "link": "https://painesicirc.ro/post/baschet-romania-danemarca-80-84-dupa-prelungiri-in-precalificarile-eurobasket-2029-timisoara-29-noiembrie-2026",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "- Echipa națională masculină de baschet a României a pierdut cu Danemarca, scor 80-84, după prelungiri, în meciul disputat la Timișoara pe 29 noiembrie 2026. - Partida a făcut parte din grupa D a precalificărilor FIBA EuroBasket 2029 (Pre-Qualifiers), turul 2.",
+      "guid": "https://painesicirc.ro/post/baschet-romania-danemarca-80-84-dupa-prelungiri-in-precalificarile-eurobasket-2029-timisoara-29-noiembrie-2026",
+      "creator": null,
+      "enclosure": {
+        "url": "https://painesicirc.ro/images/posts/baschet-romania-danemarca-80-84-dupa-prelungiri-in-precalificarile-eurobasket-2029-timisoara-29-noiembrie-2026_master.webp"
+      }
+    },
+    {
+      "title": "Cardul de sănătate revine de la 1 decembrie. Buletinul electronic devine alternativă",
+      "link": "https://painesicirc.ro/post/card-sanatate-buletin-electronic-1-decembrie",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "CNAS reia semnarea serviciilor cu cardul de sănătate și permite folosirea cărții electronice de identitate. Cele două documente vor funcționa în paralel.",
+      "guid": "https://painesicirc.ro/post/card-sanatate-buletin-electronic-1-decembrie",
+      "creator": null,
+      "enclosure": {
+        "url": "https://painesicirc.ro/images/posts/card-sanatate-buletin-electronic-1-decembrie.webp"
+      }
+    },
+    {
+      "title": "Cemre Baysel confirmă o relație cu un fotbalist de la Beşiktaş (publicat în România pe 29 noiembrie 2026)",
+      "link": "https://painesicirc.ro/post/cemre-baysel-confirma-o-relatie-cu-un-fotbalist-de-la-besiktas-publicat-in-romania-pe-29-noiembrie-2026",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "contentSnippet": "Titlu în limba originală: Cemre Baysel confirms relationship with Beşiktaş footballer",
+      "guid": "https://painesicirc.ro/post/cemre-baysel-confirma-o-relatie-cu-un-fotbalist-de-la-besiktas-publicat-in-romania-pe-29-noiembrie-2026",
+      "creator": null,
+      "enclosure": {
+        "url": "https://painesicirc.ro/images/posts/cemre-baysel-confirma-o-relatie-cu-un-fotbalist-de-la-besiktas-publicat-in-romania-pe-29-noiembrie-2026_master.webp"
+      }
+    }
+  ]
 }
