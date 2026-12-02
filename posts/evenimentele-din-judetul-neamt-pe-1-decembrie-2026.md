@@ -1,15 +1,15 @@
 ---
 postFormat: 'text'
 trending: false
-title: "Evenimentele din județul Neamț pe 1 Decembrie 2026"
-excerpt: "Județul Neamț a marcat 1 Decembrie 2026 cu festivități diverse, de la parade în Piatra Neamț și Roman, până la incidente notabile, precum un accident în Pipirig și o întrerupere a furnizării apei potabile în mai multe comune."
+title: "Evenimentele din județul Neamț pe 1 decembrie 2026"
+excerpt: "Pe 1 decembrie 2026, județul Neamț a fost martorul unor incidente notabile, dar și al unor festivități cu ocazia Zilei Naționale. Între accidente rutiere, incendii și manifestări oficiale, comunitatea a fost activă și implicată în evenimentele zilei."
 featureImg: https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg
-date: Dec 01 2026
+date: Dec 02 2026
 cate: 'Azi in Piatra Neamt'
 cate_bg: 'bg-color-red-one'
 cate_img: '/images/category/world.png'
-post_views: '4K Vizualizari'
-post_share: '24 Shares'
+post_views: '10K Vizualizari'
+post_share: '4 Shares'
 author_name: 'Ioana Păduraru'
 author_desg: 'Publisher'
 author_img: '/images/author/cristina.png'
@@ -18,32 +18,18 @@ tags:
 - Azi in Piatra Neamt
 ---
 
-##  Celebrări de Ziua Națională
+## Incidente și Evenimente Rutiere
+Pe DN 15B, în localitatea **Pipirig**, a avut loc un accident rutier neobișnuit când roțile unei autocisterne, care transporta 18 tone de motorină, s-au desprins în timpul mersului. O roată a intrat pe contrasens, izbind un autoturism condus de o femeie de 43 de ani din **Târgu Neamț**. În urma coliziunii, atât șoferița, cât și doi minori, de 15 și 16 ani, care se aflau în mașină, au suferit răni ușoare și au fost transportați la spital. Poliția a deschis un dosar penal pentru vătămare corporală din culpă și va efectua o expertiză tehnică asupra vehiculului implicat.
 
-**Parada din Piatra Neamț**
-Municipiul Piatra Neamț a organizat o ceremonie militară de amploare în Piața Ștefan cel Mare, cu ocazia Zilei Naționale a României. Evenimentul a inclus o expoziție de tehnică militară pe strada Mihai Eminescu, spectacole de artificii și primul concert al Fanfarei Municipiului, inițiat de primarul Adrian Niță. La defilare au participat militari din Batalionul 634 Infanterie „Mareșal Józef Piłsudski”, elevi de la Colegiul Național Militar „Ștefan cel Mare” și echipaje de jandarmi și pompieri din județ. Seara, festivitățile au continuat cu un concert susținut de artista Vlăduța Lupău.
+Un alt eveniment nefericit s-a petrecut în **Roman**, unde un incendiu a izbucnit la apartamentul unei femei de 90 de ani, situat la primul etaj al unui bloc de locuințe. Aceasta a suferit arsuri și a fost preluată de echipajele de urgență pentru îngrijiri medicale. Pompierii din Neamț au intervenit prompt pentru a stinge flăcările și a limita pagubele.
 
-**Ceremonial în Roman**
-În Roman, Ziua Națională a fost marcată printr-un ceremonial militar-religios și o paradă centrală. Forțele de ordine au fost mobilizate pentru a asigura siguranța cetățenilor în timpul sărbătorilor de 1 Decembrie, axându-se pe monitorizarea traficului și gestionarea manifestărilor publice.
+## Ceremonii și Sărbători
+Municipiul **Piatra Neamț** a celebrat Ziua Națională a României printr-o serie de manifestări în Piața Ștefan cel Mare. Ceremoniile au inclus depuneri de coroane, parade și un concert de debut al noii Fanfare a Municipiului, care a fost bine primit de localnici.
 
-**Târgu Neamț, fără sărbători oficiale**
-Spre deosebire de celelalte localități, Primăria Târgu Neamț a ales să nu organizeze evenimente dedicate zilei de 1 Decembrie, o decizie considerată surprinzătoare și neobișnuită comparativ cu anii anteriori, când orașul avea tradiția de a găzdui slujbe religioase și spectacole culturale.
+În **Roman**, autoritățile au organizat, de asemenea, ceremonii festive în Piața Roman Vodă, încheiate cu o paradă pe bulevardul Roman Mușat. Discursuri emoționante din partea oficialităților au subliniat importanța unității și a tradițiilor naționale.
 
-##  Probleme locale
+## Lucrări de Mentenanță
+Compania de distribuție a energiei electrice a comunicat despre întreruperi planificate în alimentarea cu energie pentru 2 și 3 decembrie, acestea fiind necesare pentru lucrări de întreținere și modernizare. Zone din **Târgu Neamț** și **Bicaz** vor fi afectate temporar, iar distribuitorul a recomandat consumatorilor să consulte planul de întreruperi pentru a evita inconveniente.
 
-**Întreruperea apei potabile**
-Compania Județeană APA SERV S.A. a informat despre întreruperea furnizării apei potabile în comunele Vânători-Neamț, Răucești, Agapia, Bălțătești și Grumăzești, din cauza avariilor repetate la conducta de aducțiune din zona Preutești și a limitărilor de capacitate ale captării Lunca.
-
-##  Accident rutier
-
-**Incident pe DN 15B în Pipirig**
-Un accident neobișnuit a avut loc pe DN 15B, în Pipirig, soldându-se cu rănirea ușoară a trei persoane care au fost transportate la spital. Incidentul a fost cauzat de desprinderea roților de pe o autocisternă care transporta motorină, una dintre roți pătrunzând pe contrasens și lovind un autoturism. Traficul în zonă a fost restricționat, reluarea circulației normale fiind estimată pentru ora 15:00.
-
-##  Mesajul președintelui CJ Neamț
-
-**Discursul lui Daniel Harpa**
-Cu ocazia Zilei Naționale, președintele Consiliului Județean Neamț, Daniel Harpa, a subliniat importanța identității județului în cadrul discursului său de la Piatra Neamț, reafirmând că Neamțul are un loc special pe harta României, în contextul discuțiilor recente despre reorganizarea teritorială.
-
-##  Concluzie
-
-Ziua de 1 Decembrie 2026 a fost marcată de o serie de evenimente festive în județul Neamț, cu excepția city Târgu Neamț, care nu a avut manifestări oficiale. Un accident rutier a adus îngrijorare, iar problemele legate de alimentarea cu apă au afectat mai multe comunități. Discursurile politice au reafirmat semnificația identității locale în contextul național.
+## Concluzie
+Data de 1 decembrie 2026 a adus în județul Neamț un amestec de activități festive și intervenții urgente, demonstrând astfel atât spiritul comunității, cât și provocările cotidiene cu care aceasta se confruntă.
