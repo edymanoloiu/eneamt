@@ -9,7 +9,7 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 03 Dec 2026 06:30:29 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 13:08:18 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -24,6 +24,16 @@
             <enclosure url="/images/posts/hlapesti-masuratori-cadastrale-2026.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
+            <title><![CDATA[Neamțul intră joi seară sub Cod galben pentru depuneri de polei]]></title>
+            <description><![CDATA[Atenționarea ANM pentru nordul și centrul Moldovei începe pe 3 decembrie la ora 20:00 și se termină vineri la ora 04:00.]]></description>
+            <link>https://eneamt.ro/post/cod-galben-neamt-polei-noaptea-3-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/cod-galben-neamt-polei-noaptea-3-decembrie-2026</guid>
+            <category><![CDATA[Meteo]]></category>
+            <category><![CDATA[Polei]]></category>
+            <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/anm-polei-moldova-3-4-decembrie-2026.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
             <title><![CDATA[Documentele cadastrale pentru șase sectoare din Valea Ursului, publice din 10 decembrie]]></title>
             <description><![CDATA[Primăria deschide o perioadă de consultare de 60 de zile pentru sectoarele 7, 62, 63, 64, 68 și 71. Rectificările se pot cere cu documente justificative.]]></description>
             <link>https://eneamt.ro/post/documente-cadastru-valea-ursului-sase-sectoare-decembrie-2026</link>
@@ -35,10 +45,28 @@
             <enclosure url="/images/posts/valea-ursului-afisare-cadastru-2026.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
+            <title><![CDATA[Evenimente culturale de top în Piatra Neamț - 3 decembrie 2026]]></title>
+            <description><![CDATA[Pe 3 decembrie 2026, Piatra Neamț se transformă într-un adevărat hub cultural, cu spectacole de teatru, concerte și târguri tradiționale care atrag atenția comunității. Iată ce nu trebuie să ratezi.]]></description>
+            <link>https://eneamt.ro/post/evenimente-culturale-de-top-in-piatra-neamt-3-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/evenimente-culturale-de-top-in-piatra-neamt-3-decembrie-2026</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
             <title><![CDATA[Evenimente notabile în Neamț pe 2 decembrie 2026]]></title>
             <description><![CDATA[Pe 2 decembrie 2026, județul Neamț a fost martor la o serie de incidente și evenimente semnificative, de la tragedii locale la măsuri economice și sociale. Detalii esențiale din Piatra Neamț, Târgu Neamț și alte localități din județ sunt prezentate în continuare.]]></description>
             <link>https://eneamt.ro/post/evenimente-notabile-in-neamt-pe-2-decembrie-2026</link>
             <guid isPermaLink="true">https://eneamt.ro/post/evenimente-notabile-in-neamt-pe-2-decembrie-2026</guid>
+            <category><![CDATA[Azi in Piatra Neamt]]></category>
+            <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Evenimentele zilei de 2 decembrie 2026 în județul Neamț]]></title>
+            <description><![CDATA[În județul Neamț, ziua de 2 decembrie 2026 a adus o serie de evenimente importante: o tragedie la Târgu Neamț, o intervenție spectaculoasă a poliției în Roman, probleme hidrologice pe râul Bistrița și acțiuni sociale dedicate persoanelor cu dizabilități. Iată detaliile esențiale.]]></description>
+            <link>https://eneamt.ro/post/evenimentele-zilei-de-2-decembrie-2026-in-judetul-neamt</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/evenimentele-zilei-de-2-decembrie-2026-in-judetul-neamt</guid>
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
@@ -180,35 +208,6 @@
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Mon, 30 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Cupa Școlilor din Neamț, prilej pentru discuții despre prevenirea consumului de droguri]]></title>
-            <description><![CDATA[Polițiștii și jandarmii au vorbit cu tinerii despre presiunea anturajului, sănătate și decizii responsabile la două activități din 30 noiembrie.]]></description>
-            <link>https://eneamt.ro/post/cupa-scolilor-neamt-politie-prevenire-consum-droguri</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/cupa-scolilor-neamt-politie-prevenire-consum-droguri</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[IPJ Neamț]]></category>
-            <pubDate>Mon, 30 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/cupa-scolilor-neamt-politie-prevenire-consum-droguri.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele Culturale de 1 Decembrie 2026 în Piatra Neamț]]></title>
-            <description><![CDATA[Pe 1 decembrie 2026, Piatra Neamț a fost gazda unor evenimente culturale importante, inclusiv ceremonii militare, debutul Fanfarei Municipiului și un concert susținut de Vlăduța Lupău.]]></description>
-            <link>https://eneamt.ro/post/evenimentele-culturale-de-1-decembrie-2026-in-piatra-neamt</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/evenimentele-culturale-de-1-decembrie-2026-in-piatra-neamt</guid>
-            <category><![CDATA[Evenimente si cultura]]></category>
-            <pubDate>Mon, 30 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[IPJ Neamț: cercetări după rănirea unei femei la Borlești și un accident la Oglinzi]]></title>
-            <description><![CDATA[Poliția a anunțat că o tânără din Borlești a ajuns la spital, iar dosarul este cercetat ca tentativă de omor. În Oglinzi, un șofer de 19 ani a fost rănit pe DJ 157G.]]></description>
-            <link>https://eneamt.ro/post/ipj-neamt-29-noiembrie-borlesti-oglinzi-dosare</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/ipj-neamt-29-noiembrie-borlesti-oglinzi-dosare</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[IPJ Neamț]]></category>
-            <pubDate>Mon, 30 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/ipj-neamt-29-noiembrie-borlesti-oglinzi-dosare.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
