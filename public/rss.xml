@@ -9,9 +9,29 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 09:00:42 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 14:51:40 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[APA SERV întrerupe apa până sâmbătă în Vânători-Neamț și alte patru comune]]></title>
+            <description><![CDATA[Oprirea începe vineri la 15:30 și este estimată până sâmbătă la 14:30, după avarii la aducțiunea Preutești.]]></description>
+            <link>https://eneamt.ro/post/apa-serv-oprire-vanatori-raucesti-agapia-baltatesti-grumazesti</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/apa-serv-oprire-vanatori-raucesti-agapia-baltatesti-grumazesti</guid>
+            <category><![CDATA[Azi in Piatra Neamt]]></category>
+            <category><![CDATA[Bicaz]]></category>
+            <category><![CDATA[ISU Neamț]]></category>
+            <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/apa-serv-oprire-vanatori-raucesti-agapia-baltatesti-grumazesti.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Evenimente culturale de marcă în Piatra Neamț pe 4 decembrie 2026]]></title>
+            <description><![CDATA[Pe 4 decembrie 2026, Piatra Neamț se bucură de o zi plină de activități culturale, de la premiere teatrale pentru copii la festivaluri muzicale și expoziții de artă. Descoperă toate detaliile acestui eveniment special.]]></description>
+            <link>https://eneamt.ro/post/evenimente-culturale-de-marca-in-piatra-neamt-pe-4-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/evenimente-culturale-de-marca-in-piatra-neamt-pe-4-decembrie-2026</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Evenimentele din 3 decembrie 2026 în județul Neamț]]></title>
             <description><![CDATA[În județul Neamț, ziua de 3 decembrie 2026 a fost marcată de incidente rutiere, situații hidrologice deosebite, evenimente culturale și lucrări de infrastructură. Află detaliile din cele mai importante știri ale zilei.]]></description>
@@ -187,25 +207,6 @@
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscopul zilei: ce îți rezervă astrele azi, în funcție de zodie – 02 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 02 decembrie 2026 Berbec General: Astăzi prioritățile devin mai clare dacă verificați faptele înainte de a acționa. Evitați deciziile impulsive; o pauză scurtă pentru clarificări vă protejează colaborările și reduce erorile de comunicare. Concentrarea pe pași concreți aduce mai multă eficiență decât schimbările bruște de direcție. Dragoste: În cuplu, discuțiile directe pot]]></description>
-            <link>https://eneamt.ro/post/horoscopul-zilei-ce-iti-rezerva-astrele-azi-in-functie-de-zodie-02-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/horoscopul-zilei-ce-iti-rezerva-astrele-azi-in-functie-de-zodie-02-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[ISU Neamț continuă verificările nocturne pentru oamenii expuși frigului]]></title>
-            <description><![CDATA[Acțiunile au loc în Piatra-Neamț, Roman și Târgu-Neamț, iar serviciile voluntare verifică și celelalte localități ale județului.]]></description>
-            <link>https://eneamt.ro/post/isu-neamt-continua-verificarile-nocturne-pentru-oamenii-expusi-frigului</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/isu-neamt-continua-verificarile-nocturne-pentru-oamenii-expusi-frigului</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/isu-neamt-continua-verificarile-nocturne-pentru-oamenii-expusi-frigului.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
