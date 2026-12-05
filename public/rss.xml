@@ -9,7 +9,7 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 06:36:35 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 09:08:19 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -50,6 +50,26 @@
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Cinci comune din Neamț, fără apă în urma avariilor la aducțiunea Preutești]]></title>
+            <description><![CDATA[APA SERV a întrerupt furnizarea din 4 decembrie, ora 15:30, și estimează reluarea pe 5 decembrie, la 14:30.]]></description>
+            <link>https://eneamt.ro/post/intrerupere-apa-vanatori-raucesti-agapia-baltatesti-grumazesti-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/intrerupere-apa-vanatori-raucesti-agapia-baltatesti-grumazesti-2026</guid>
+            <category><![CDATA[Neamț]]></category>
+            <category><![CDATA[Furnizare apă]]></category>
+            <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/intrerupere-apa-vanatori-raucesti-agapia-baltatesti-grumazesti-2026.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Atenționare de polei pentru Piatra-Neamț, Târgu Neamț și Roznov]]></title>
+            <description><![CDATA[Codul galben ANM este valabil sâmbătă între 10:00 și 12:00 în localitățile indicate de meteorologi.]]></description>
+            <link>https://eneamt.ro/post/polei-targu-neamt-roznov-piatra-neamt-5-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/polei-targu-neamt-roznov-piatra-neamt-5-decembrie-2026</guid>
+            <category><![CDATA[Neamț]]></category>
+            <category><![CDATA[Avertizare]]></category>
+            <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/polei-targu-neamt-roznov-piatra-neamt-5-decembrie-2026.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[APA SERV întrerupe apa până sâmbătă în Vânători-Neamț și alte patru comune]]></title>
@@ -187,28 +207,6 @@
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Bilanțul IPJ Neamț după minivacanță: 659 de sancțiuni și 146 de intervenții]]></title>
-            <description><![CDATA[Polițiștii au reținut 43 de permise, au constatat 10 infracțiuni rutiere și au emis patru ordine provizorii de protecție.]]></description>
-            <link>https://eneamt.ro/post/bilant-ipj-neamt-minivacanta-659-sanctiuni-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/bilant-ipj-neamt-minivacanta-659-sanctiuni-2026</guid>
-            <category><![CDATA[Neamț]]></category>
-            <category><![CDATA[Poliție]]></category>
-            <category><![CDATA[Siguranță rutieră]]></category>
-            <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/bilant-ipj-neamt-minivacanta-659-sanctiuni-2026.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Neamț, pe harta avertizării de vreme foarte rece până pe 3 decembrie]]></title>
-            <description><![CDATA[Pentru Piatra Neamț și județul Neamț, harta ANM indică o avertizare de frig în vigoare până joi dimineața. Mesajul descrie nopți și dimineți geroase.]]></description>
-            <link>https://eneamt.ro/post/cod-galben-frig-neamt-3-decembrie-2026-2</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/cod-galben-frig-neamt-3-decembrie-2026-2</guid>
-            <category><![CDATA[Neamț]]></category>
-            <category><![CDATA[Vreme]]></category>
-            <category><![CDATA[Cod galben]]></category>
-            <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/cod-galben-frig-neamt-3-decembrie-2026-2.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
