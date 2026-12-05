@@ -9,7 +9,7 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 09:08:19 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 14:56:05 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -31,6 +31,25 @@
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Pasageră decedată în accidentul dintre o mașină și un tractor la Ingărești]]></title>
+            <description><![CDATA[Impactul de pe DJ 155 I a rănit și conducătorul autoturismului. IPJ Neamț investighează cauza.]]></description>
+            <link>https://eneamt.ro/post/coliziune-dj155i-ingaresti-pasagera-decedata-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/coliziune-dj155i-ingaresti-pasagera-decedata-2026</guid>
+            <category><![CDATA[Neamț]]></category>
+            <category><![CDATA[DJ 155 I]]></category>
+            <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/coliziune-dj155i-ingaresti-pasagera-decedata-2026.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Evenimente culturale de referință în Piatra Neamț - 5 decembrie 2026]]></title>
+            <description><![CDATA[Pe 5 decembrie 2026, Piatra Neamț va găzdui o serie de evenimente culturale variate, de la teatru pentru copii la concerte folk și expoziții de artă, oferind comunității o zi plină de activități interesante.]]></description>
+            <link>https://eneamt.ro/post/evenimente-culturale-de-referinta-in-piatra-neamt-5-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/evenimente-culturale-de-referinta-in-piatra-neamt-5-decembrie-2026</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Evenimente semnificative în județul Neamț - 4 decembrie 2026]]></title>
@@ -187,26 +206,6 @@
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop azi pentru zodia ta – previziuni actualizate zilnic – 03 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 03 decembrie 2026 Berbec General: Azi întâmpini provocări practice care cer decizii rapide; este util să te bazezi pe date concrete și pe priorități clare. Evită asumarea mai multor sarcini simultan dacă nu poți păstra controlul asupra termenelor și responsabilităților. Abordarea organizată va reduce riscul unor erori evitable și îți va proteja]]></description>
-            <link>https://eneamt.ro/post/horoscop-azi-pentru-zodia-ta-previziuni-actualizate-zilnic-03-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/horoscop-azi-pentru-zodia-ta-previziuni-actualizate-zilnic-03-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop azi – previziuni zilnice pentru toate zodiile – 03 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 03 decembrie 2026 Berbec General: Înainte de a lua decizii impulsive, acordați-vă o pauză pentru verificarea informațiilor disponibile; mulți Berbeci simt astăzi presiunea timpului, dar clarificarea pașilor practici reduce riscul de erori. Dragoste: Comunicarea directă funcționează mai bine decât gesturile grandioase; dacă apar neînțelegeri, exprimați nevoi concrete și ascultați fără a contrazice]]></description>
-            <link>https://eneamt.ro/post/horoscop-azi-previziuni-zilnice-pentru-toate-zodiile-03-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/horoscop-azi-previziuni-zilnice-pentru-toate-zodiile-03-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
