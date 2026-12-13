@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T05:51:41.871Z",
+  "generatedAt": "2026-12-13T12:32:49.575Z",
   "obliq": [
     {
       "title": "Blat compact pentru bucătărie: ce verifici la grosime, decupaje și montaj",
@@ -502,6 +502,18 @@
   ],
   "pc": [
     {
+      "title": "Bărbat grav rănit la Dulcești, după ce două vehicule l-au prins între ele. Șoferița a fost reținută",
+      "link": "https://painesicirc.ro/post/dulcesti-accident-grav-soferita-retinuta-11-decembrie-2026",
+      "isoDate": "2026-12-13T00:00:00.000Z",
+      "pubDate": "Sun, 13 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "Accidentul s-a produs pe 9 decembrie. IPJ Constanța a anunțat pe 11 decembrie că femeia era cercetată pentru conducere sub influența alcoolului și vătămare corporală din culpă.",
+      "guid": "https://painesicirc.ro/post/dulcesti-accident-grav-soferita-retinuta-11-decembrie-2026",
+      "creator": null,
+      "enclosure": {
+        "url": "https://painesicirc.ro/images/posts/dulcesti-accident-grav-soferita-retinuta-11-decembrie-2026.webp"
+      }
+    },
+    {
       "title": "Mașină de cârnați verticală de 6 kg: ce verifici la umplere și curățare",
       "link": "https://painesicirc.ro/post/masina-carnati-verticala-6kg-umplere-curatare",
       "isoDate": "2026-12-13T00:00:00.000Z",
@@ -511,6 +523,18 @@
       "creator": null,
       "enclosure": {
         "url": "https://www.scule365.ro/uploads/produse/30272/2662740.jpg"
+      }
+    },
+    {
+      "title": "Trump susține că a discutat cu Putin despre posibilitatea unui armistițiu în Ucraina și promovează o nouă etapă a păcii",
+      "link": "https://painesicirc.ro/post/trump-sustine-ca-a-discutat-cu-putin-despre-posibilitatea-unui-armistitiu-in-ucraina-si-promoveaza-o-noua-etapa-a-pacii",
+      "isoDate": "2026-12-13T00:00:00.000Z",
+      "pubDate": "Sun, 13 Dec 2026 00:00:00 GMT",
+      "contentSnippet": "Președintele Donald Trump a anunțat că Rusia a acceptat un armistițiu temporar de sărbători cu Ucraina, valabil între 31 decembrie 2026 - 2 ianuarie 2027 și 6-8 ianuarie 2027, după o convorbire productivă cu Vladimir Putin, semnalând posibilitatea unei noi etape de pace. În paralel, președintele ucrainean Volodimir Zelenski a denunțat un atac rusesc mortal asupra unor autobuze în Zaporojie, soldat",
+      "guid": "https://painesicirc.ro/post/trump-sustine-ca-a-discutat-cu-putin-despre-posibilitatea-unui-armistitiu-in-ucraina-si-promoveaza-o-noua-etapa-a-pacii",
+      "creator": null,
+      "enclosure": {
+        "url": "https://www.expresspress.ro/wp-content/uploads/2026/12/6-7.webp"
       }
     },
     {
@@ -595,30 +619,6 @@
       "creator": null,
       "enclosure": {
         "url": "https://painesicirc.ro/images/posts/alerta-meteo-11-decembrie-viscol-polei-romania.webp"
-      }
-    },
-    {
-      "title": "Australia semnalează creșterea riscurilor cibernetice datorate folosirii inteligenței artificiale de către infractori",
-      "link": "https://painesicirc.ro/post/australia-semnaleaza-cresterea-riscurilor-cibernetice-datorate-folosirii-inteligentei-artificiale-de-catre-infractori",
-      "isoDate": "2026-12-11T00:00:00.000Z",
-      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "contentSnippet": "Autoritățile australiene avertizează că inteligența artificială folosită de grupările infracționale amplifică riscurile atacurilor cibernetice, în contextul breșei de securitate prin care hackeri au accesat datele a 14 milioane de clienți ai lanțului Woolworths, una dintre cele mai mari scurgeri de informații din Australia. Guvernul subliniază totodată creșterea frecvenței și sofisticării atacuril",
-      "guid": "https://painesicirc.ro/post/australia-semnaleaza-cresterea-riscurilor-cibernetice-datorate-folosirii-inteligentei-artificiale-de-catre-infractori",
-      "creator": null,
-      "enclosure": {
-        "url": "https://images.pexels.com/photos/5473955/pexels-photo-5473955.jpeg"
-      }
-    },
-    {
-      "title": "Cristian Bușoi părăsește PNL după trei decenii, colegii îl acuză că ar susține PSD",
-      "link": "https://painesicirc.ro/post/cristian-busoi-paraseste-pnl-dupa-trei-decenii-colegii-il-acuza-ca-ar-sustine-psd",
-      "isoDate": "2026-12-11T00:00:00.000Z",
-      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "contentSnippet": "Cristian Bușoi și-a anunțat demisia din Partidul Național Liberal după 30 de ani, pentru a prelua funcția de ministru al Energiei în Guvernul condus de Luca Niculescu, unde va activa ca independent. PNL susține însă că Bușoi reprezintă de fapt PSD în Executiv, după ce a demisionat oficial pe 10 decembrie 2026.",
-      "guid": "https://painesicirc.ro/post/cristian-busoi-paraseste-pnl-dupa-trei-decenii-colegii-il-acuza-ca-ar-sustine-psd",
-      "creator": null,
-      "enclosure": {
-        "url": "https://www.expresspress.ro/wp-content/uploads/2026/12/Cristian-Busoi.jpg"
       }
     }
   ]

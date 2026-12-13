@@ -9,9 +9,37 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 20:09:06 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 12:32:50 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Evenimentele din județul Neamț pe 12 decembrie 2026]]></title>
+            <description><![CDATA[Pe 12 decembrie 2026, județul Neamț a fost scena unor evenimente semnificative, incluzând accidente rutiere, inițiative în educație și sănătate, precum și evoluții în economia locală. Iată un rezumat al principalelor știri din zonă.]]></description>
+            <link>https://eneamt.ro/post/evenimentele-din-judetul-neamt-pe-12-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/evenimentele-din-judetul-neamt-pe-12-decembrie-2026</guid>
+            <category><![CDATA[Azi in Piatra Neamt]]></category>
+            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Întrerupere programată de electricitate în Dumbrava Roșie, pe 15 decembrie]]></title>
+            <description><![CDATA[Lucrările la instalațiile electrice vor afecta zona PT 2 între orele 09:00 și 16:00, potrivit anunțului publicat de primărie.]]></description>
+            <link>https://eneamt.ro/post/intrerupere-electricitate-dumbrava-rosie-15-decembrie</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/intrerupere-electricitate-dumbrava-rosie-15-decembrie</guid>
+            <category><![CDATA[Azi in Piatra Neamt]]></category>
+            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/intrerupere-electricitate-dumbrava-rosie-15-decembrie.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Arest preventiv după accidentul mortal din Târgu-Neamț: doi pietoni loviți pe strada Castanilor]]></title>
+            <description><![CDATA[Un bărbat de 29 de ani a murit, iar celălalt a ajuns la spital. IPJ Neamț spune că șoferul bănuit a plecat de la locul accidentului și a fost identificat ulterior.]]></description>
+            <link>https://eneamt.ro/post/targu-neamt-pieton-mort-sofer-arestat-castanilor-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/targu-neamt-pieton-mort-sofer-arestat-castanilor-decembrie-2026</guid>
+            <category><![CDATA[Știri locale]]></category>
+            <category><![CDATA[Accident rutier]]></category>
+            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/targu-neamt-pieton-mort-sofer-arestat-castanilor-decembrie-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Un bărbat din Bicaz a murit pe un drum forestier din apropierea satului Dreptu]]></title>
             <description><![CDATA[Incidentul a fost semnalat vineri în punctul Preluca. Poliția a deschis un dosar pentru a stabili împrejurările.]]></description>
@@ -172,34 +200,6 @@
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Sun, 06 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop zilnic azi – dragoste, bani și sănătate pentru fiecare zodie – 07 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 07 decembrie 2026 Berbec General: Pe baza observațiilor obișnuite ale mișcărilor planetare, ziua de azi poate aduce inițiative practice care necesită răbdare. Evitați deciziile impulsive; este o estimare rezonabilă că planificarea atentă vă va oferi rezultate mai stabile. Prioritați sarcinile care au termene clare și comunicați clar așteptările cu colegii. Dragoste: În]]></description>
-            <link>https://eneamt.ro/post/horoscop-zilnic-azi-dragoste-bani-si-sanatate-pentru-fiecare-zodie-07-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/horoscop-zilnic-azi-dragoste-bani-si-sanatate-pentru-fiecare-zodie-07-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Sun, 06 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Cultura în Piatra Neamț: Evenimentele cheie ale zilei de 6 decembrie 2026]]></title>
-            <description><![CDATA[Pe 6 decembrie 2026, Piatra Neamț va găzdui o serie de evenimente culturale importante, de la spectacole de teatru la proiecții cinematografice și târguri de sărbători.]]></description>
-            <link>https://eneamt.ro/post/cultura-in-piatra-neamt-evenimentele-cheie-ale-zilei-de-6-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/cultura-in-piatra-neamt-evenimentele-cheie-ale-zilei-de-6-decembrie-2026</guid>
-            <category><![CDATA[Evenimente si cultura]]></category>
-            <pubDate>Sat, 05 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele culturale de pe 6 decembrie 2026 în Piatra Neamț]]></title>
-            <description><![CDATA[La data de 6 decembrie 2026, Piatra Neamț va găzdui o serie de evenimente culturale notabile, de la festivaluri muzicale la expoziții de artă vizuală, oferind comunității o diversitate de activități de sărbătoare.]]></description>
-            <link>https://eneamt.ro/post/evenimentele-culturale-de-pe-6-decembrie-2026-in-piatra-neamt</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/evenimentele-culturale-de-pe-6-decembrie-2026-in-piatra-neamt</guid>
-            <category><![CDATA[Evenimente si cultura]]></category>
-            <pubDate>Sat, 05 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
