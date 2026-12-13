@@ -9,7 +9,7 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 12:32:50 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 17:11:29 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -29,6 +29,16 @@
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/intrerupere-electricitate-dumbrava-rosie-15-decembrie.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Întreruperi de curent în Neamț. Programul din Bârgăuani și zonele Bicaz și Târgu Neamț]]></title>
+            <description><![CDATA[Intervențiile în aria PT 1 Hârtop sunt prevăzute pentru marți și miercuri. Alte lucrări sunt anunțate până vineri, 18 decembrie.]]></description>
+            <link>https://eneamt.ro/post/neamt-intreruperi-curent-bargaoani-bicaz-targu-neamt-decembrie</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/neamt-intreruperi-curent-bargaoani-bicaz-targu-neamt-decembrie</guid>
+            <category><![CDATA[Neamț]]></category>
+            <category><![CDATA[Energie]]></category>
+            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/neamt-intreruperi-curent-bargaoani-bicaz-targu-neamt-decembrie.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Arest preventiv după accidentul mortal din Târgu-Neamț: doi pietoni loviți pe strada Castanilor]]></title>
@@ -190,16 +200,6 @@
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <pubDate>Sun, 06 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop azi pentru zodia ta – previziuni actualizate zilnic – 07 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 07 decembrie 2026 Berbec General: Ziua favorizează clarificarea priorităților; observațiile directe vor aduce mai mult folos decât planurile ambițioase. Este posibil să apară solicitări care cer decizii rapide, însă evaluarea pragmatică a opțiunilor va limita erorile. Evitați asumarea de responsabilități noi fără termene clare. Dragoste: În relații, comunicarea rațională pune bazele unui]]></description>
-            <link>https://eneamt.ro/post/horoscop-azi-pentru-zodia-ta-previziuni-actualizate-zilnic-07-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/horoscop-azi-pentru-zodia-ta-previziuni-actualizate-zilnic-07-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Sun, 06 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
