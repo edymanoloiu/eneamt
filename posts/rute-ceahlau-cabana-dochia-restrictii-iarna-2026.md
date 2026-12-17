@@ -35,3 +35,7 @@ Pentru traseele accesibile, Salvamont recomandă echipament specific iernii, ver
 ## Sursă
 
 Comunicatul și declarațiile Serviciului Public Județean Salvamont Neamț, transmise la 16 decembrie 2026 și relatate de presa locală.
+
+## Surse
+
+- [Relatarea locală și informațiile atribuite instituției](https://mesagerulneamt.ro/2026/12/doua-trasee-inchise-pe-muntele-ceahlau-pana-in-aprilie-2027/)
