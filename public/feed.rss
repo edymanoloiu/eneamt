@@ -9,9 +9,18 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 20:32:38 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 12:16:25 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Trecerile de pietoni de pe drumurile județene Neamț ar putea primi avertizare suplimentară]]></title>
+            <description><![CDATA[Proiectul din agenda CJ din 17 decembrie se află la etapa documentelor de fundamentare, înaintea lucrărilor.]]></description>
+            <link>https://eneamt.ro/post/treceri-pietoni-neamt-avertizare-luminoasa-proiect-cj</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/treceri-pietoni-neamt-avertizare-luminoasa-proiect-cj</guid>
+            <category><![CDATA[Știri locale]]></category>
+            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/treceri-pietoni-neamt-avertizare-luminoasa-proiect-cj.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Incendiu mortal la Văratec: o casă a ars, iar un bărbat a fost găsit în interior]]></title>
             <description><![CDATA[Echipajele din Târgu-Neamț și Agapia au intervenit după un apel la 112 făcut miercuri, în jurul orei 07:20.]]></description>
@@ -191,15 +200,6 @@
             <category><![CDATA[Evenimente si cultura]]></category>
             <pubDate>Mon, 07 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele relevante din județul Neamț pe 7 decembrie 2026]]></title>
-            <description><![CDATA[Pe 7 decembrie 2026, județul Neamț a fost martor la o serie de evenimente semnificative, de la situații de urgență legate de violență domestică, până la evoluții în educație și administrație. Detalii despre ceea ce s-a întâmplat în Piatra Neamț și împrejurimi.]]></description>
-            <link>https://eneamt.ro/post/evenimentele-relevante-din-judetul-neamt-pe-7-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/evenimentele-relevante-din-judetul-neamt-pe-7-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <pubDate>Mon, 07 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
