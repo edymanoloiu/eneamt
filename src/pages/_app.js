@@ -5,7 +5,7 @@ import "../styles/24h-news-magazine.css";
 import Script from "next/script";
 import ConsentFooter from "../components/consentFooter";
 import { useRouter } from "next/router";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 const themeInitScript = `
 	(function () {
@@ -23,6 +23,10 @@ const themeInitScript = `
 const GA_ID = "G-FL2BLLX9PN";
 
 function MyApp({ Component, pageProps }) {
+	const [hasConsent, setHasConsent] = useState(false);
+	useEffect(() => {
+		setHasConsent(document.cookie.split("; ").some((cookie) => cookie === "pnConsent=true"));
+	}, []);
 	const router = useRouter();
 
 	useEffect(() => {
@@ -47,16 +51,17 @@ function MyApp({ Component, pageProps }) {
 	useEffect(() => {
 		const handleRouteChange = (url) => {
 			if (typeof window.gtag === "function") {
-				window.gtag("config", GA_ID, { page_path: url });
+				if (hasConsent && typeof window.gtag === "function") window.gtag("config", GA_ID, { page_path: url });
 			}
 		};
 		router.events.on("routeChangeComplete", handleRouteChange);
 		return () => router.events.off("routeChangeComplete", handleRouteChange);
-	}, [router.events]);
+	}, [router.events, hasConsent]);
 
 	return (
 		<>
-			<Script id="theme-init" strategy="beforeInteractive">
+			{hasConsent && (<>
+<Script id="theme-init" strategy="beforeInteractive">
 				{themeInitScript}
 			</Script>
 			<Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
@@ -81,7 +86,8 @@ function MyApp({ Component, pageProps }) {
 					gtag('config', '${GA_ID}', { page_path: window.location.pathname });
 				`}
 			</Script>
-			<ConsentFooter />
+			</>)}
+			<ConsentFooter onAccept={() => setHasConsent(true)} />
 			<Component {...pageProps} />
 		</>
 	);
