@@ -9,7 +9,7 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 13:27:15 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 13:50:50 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -20,6 +20,15 @@
             <category><![CDATA[Știri locale]]></category>
             <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/consiliul-targu-neamt-22-decembrie-impozite-2027.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Piatra Neamț: O zi dedicată culturii - 17 decembrie 2026]]></title>
+            <description><![CDATA[Pe 17 decembrie 2026, Piatra Neamț a fost animată de evenimente culturale variate, incluzând concerte, expoziții de artă și recitaluri, toate dedicându-se comunității locale.]]></description>
+            <link>https://eneamt.ro/post/piatra-neamt-o-zi-dedicata-culturii-17-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/piatra-neamt-o-zi-dedicata-culturii-17-decembrie-2026</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Trecerile de pietoni de pe drumurile județene Neamț ar putea primi avertizare suplimentară]]></title>
@@ -189,16 +198,6 @@
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ce spun astrele azi? Horoscopul zilei pentru toate zodiile – 08 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 08 decembrie 2026 Astăzi, 8 decembrie 2026: interpretarea este bazată pe tendințele astrologice observabile și oferă repere practice, nu predicții absolute. Abordați recomandările ca sugestii pentru gestionarea deciziilor de azi. Berbec General: Pe baza tranzitelor curente, Berbecii pot resimți nevoia de a pune ordine în proiectele în curs. Este un moment prielnic]]></description>
-            <link>https://eneamt.ro/post/ce-spun-astrele-azi-horoscopul-zilei-pentru-toate-zodiile-08-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/ce-spun-astrele-azi-horoscopul-zilei-pentru-toate-zodiile-08-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Mon, 07 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
