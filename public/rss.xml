@@ -9,7 +9,7 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 13:50:50 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 22:48:39 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -29,6 +29,17 @@
             <category><![CDATA[Evenimente si cultura]]></category>
             <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Spre Cabana Dochia: două rute din Ceahlău sunt restricționate din cauza gheții]]></title>
+            <description><![CDATA[Salvamont Neamț a oprit accesul pe porțiunea Duruitoarea–Dochia și pe traseul prin Poiana Maicilor și Ocolașul Mic. Restricțiile sunt în vigoare din 16 decembrie; nu a fost stabilită o dată de redeschidere.]]></description>
+            <link>https://eneamt.ro/post/rute-ceahlau-cabana-dochia-restrictii-iarna-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/rute-ceahlau-cabana-dochia-restrictii-iarna-2026</guid>
+            <category><![CDATA[Cabana Dochia]]></category>
+            <category><![CDATA[Ceahlău]]></category>
+            <category><![CDATA[siguranță montană]]></category>
+            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/rute-ceahlau-cabana-dochia-restrictii-iarna-2026.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Trecerile de pietoni de pe drumurile județene Neamț ar putea primi avertizare suplimentară]]></title>
@@ -185,16 +196,6 @@
             <description><![CDATA[Horoscoc zilnic – 09 decembrie 2026 Berbec General: Ziua aduce claritate în privința priorităților; dacă aveți decizii de luat, verificați informațiile înainte de a le pune în aplicare. Contextul profesional poate cere adaptare rapidă, dar rețineți că schimbările bine planificate sunt mai eficiente decât reacțiile impulsive. Dragoste: Comunicarea directă funcționează azi mai bine decât gesturile]]></description>
             <link>https://eneamt.ro/post/horoscop-azi-previziuni-zilnice-pentru-toate-zodiile-09-decembrie-2026</link>
             <guid isPermaLink="true">https://eneamt.ro/post/horoscop-azi-previziuni-zilnice-pentru-toate-zodiile-09-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop zilnic azi – dragoste, bani și sănătate pentru fiecare zodie – 09 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 09 decembrie 2026 Berbec General: Din perspectivă astrologică, ziua favorizează inițiative clare și reducerea ambiguității. Evită deciziile impulsive: câteva minute de reflecție te pot scuti de corecții ulterioare. Fapt: responsabilitățile curente necesită atenție; estimare: dacă prioritizezi, poți obține progrese vizibile. În investigare rămâne impactul unor propuneri pe termen lung, evaluat mai bine]]></description>
-            <link>https://eneamt.ro/post/horoscop-zilnic-azi-dragoste-bani-si-sanatate-pentru-fiecare-zodie-09-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/horoscop-zilnic-azi-dragoste-bani-si-sanatate-pentru-fiecare-zodie-09-decembrie-2026</guid>
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
