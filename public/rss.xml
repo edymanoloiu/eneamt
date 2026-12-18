@@ -9,9 +9,20 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 22:48:39 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 10:44:43 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Când sunt deschise ghișeele de cazier din Neamț înainte de Crăciun și Anul Nou]]></title>
+            <description><![CDATA[Ghișeele au program normal în 21–23 și 28–30 decembrie, program 08:30–14:00 în ajunuri și sunt închise în zilele de sărbătoare.]]></description>
+            <link>https://eneamt.ro/post/cazier-neamt-ghisee-program-craciun-anul-nou-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/cazier-neamt-ghisee-program-craciun-anul-nou-2026</guid>
+            <category><![CDATA[Cazier judiciar]]></category>
+            <category><![CDATA[Program]]></category>
+            <category><![CDATA[Sărbători]]></category>
+            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/cazier-neamt-ghisee-program-craciun-anul-nou-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Impozitele din 2027, pe proiectul ordinii de zi la Târgu Neamț]]></title>
             <description><![CDATA[Ședința este programată pentru 22 decembrie, ora 14:00; proiectele de hotărâre nu sunt încă adoptate.]]></description>
@@ -189,16 +200,6 @@
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop azi – previziuni zilnice pentru toate zodiile – 09 decembrie 2026]]></title>
-            <description><![CDATA[Horoscoc zilnic – 09 decembrie 2026 Berbec General: Ziua aduce claritate în privința priorităților; dacă aveți decizii de luat, verificați informațiile înainte de a le pune în aplicare. Contextul profesional poate cere adaptare rapidă, dar rețineți că schimbările bine planificate sunt mai eficiente decât reacțiile impulsive. Dragoste: Comunicarea directă funcționează azi mai bine decât gesturile]]></description>
-            <link>https://eneamt.ro/post/horoscop-azi-previziuni-zilnice-pentru-toate-zodiile-09-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/horoscop-azi-previziuni-zilnice-pentru-toate-zodiile-09-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
