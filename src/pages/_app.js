@@ -51,7 +51,7 @@ function MyApp({ Component, pageProps }) {
 	useEffect(() => {
 		const handleRouteChange = (url) => {
 			if (typeof window.gtag === "function") {
-				if (hasConsent && typeof window.gtag === "function") window.gtag("config", GA_ID, { page_path: url });
+				if ((hasConsent || document.getElementById("consent-analytics-script")) && typeof window.gtag === "function") window.gtag("config", GA_ID, { page_path: url });
 			}
 		};
 		router.events.on("routeChangeComplete", handleRouteChange);
