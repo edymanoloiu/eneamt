@@ -9,9 +9,20 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 10:40:19 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 10:49:34 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[CautiMasina.ro separă publicația auto de aplicația de căutare]]></title>
+            <description><![CDATA[Știrile, testele și ghidurile rămân pe CautiMasina.ro. Cercetarea personalizată a ofertelor auto este disponibilă în aplicația separată.]]></description>
+            <link>https://eneamt.ro/post/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026</guid>
+            <category><![CDATA[CautiMasina]]></category>
+            <category><![CDATA[știri auto]]></category>
+            <category><![CDATA[ghiduri auto]]></category>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Avariile de la Preutești și Lunca lasă cinci comune fără apă până vineri după-amiază]]></title>
             <description><![CDATA[Întreruperea anunțată de APA SERV afectează localități din zona Târgu Neamț până pe 19 decembrie, ora 14:30.]]></description>
@@ -190,16 +201,6 @@
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop azi pentru zodia ta – previziuni actualizate zilnic – 10 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 10 decembrie 2026 Berbec General: Azi e utilă prudența în decizii care cer energie și inițiativă. Contextul favorizează clarificarea priorităților, dar există riscul de a porni proiecte fără plan concret. Observațiile astrale sugerează să verificați informațiile înainte de a le folosi în luarea deciziilor. Păstrați comunicarea deschisă cu partenerii de lucru și]]></description>
-            <link>https://eneamt.ro/post/horoscop-azi-pentru-zodia-ta-previziuni-actualizate-zilnic-10-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/horoscop-azi-pentru-zodia-ta-previziuni-actualizate-zilnic-10-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
