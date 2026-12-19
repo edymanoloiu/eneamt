@@ -9,7 +9,7 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 10:49:34 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 11:42:05 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -31,6 +31,15 @@
             <category><![CDATA[Actualitate]]></category>
             <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/avarii-preutesti-lunca-intrerupere-apa-cinci-comune-neamt.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Locuitorii din Piatra Neamț pot trimite observații despre taxele din 2027]]></title>
+            <description><![CDATA[Proiectul de taxe și impozite pentru Piatra Neamț a fost publicat pe 16 decembrie. Primăria anunță 10 zile lucrătoare pentru propuneri.]]></description>
+            <link>https://eneamt.ro/post/consultare-impozite-2027-piatra-neamt-termen-observatii</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/consultare-impozite-2027-piatra-neamt-termen-observatii</guid>
+            <category><![CDATA[Actualitate]]></category>
+            <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/consultare-impozite-2027-piatra-neamt-termen-observatii.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Când sunt deschise ghișeele de cazier din Neamț înainte de Crăciun și Anul Nou]]></title>
@@ -192,15 +201,6 @@
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele din județul Neamț pe 9 decembrie 2026]]></title>
-            <description><![CDATA[Ieri, 9 decembrie 2026, în județul Neamț s-au desfășurat activități importante, inclusiv o ședință a Consiliului Județean și incidentul grav din Târgu Neamț. De asemenea, s-au discutat măsuri în domeniul educației și au avut loc pregătiri pentru festivalul caritabil 'Ella Suciu'.]]></description>
-            <link>https://eneamt.ro/post/evenimentele-din-judetul-neamt-pe-9-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/evenimentele-din-judetul-neamt-pe-9-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
