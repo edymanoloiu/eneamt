@@ -96,7 +96,7 @@ export async function getStaticProps({ res }) {
 
 	const allPosts = [
 		...takeLatest((a) => a.cate === "Evenimente si cultura"),
-		...takeLatest((a) => isLocalNewsCate(a.cate)),
+		...takeLatest((a) => isLocalNewsCate(a.cate) || ["Știri locale", "Știri", "Actualitate", "Comunitate"].includes(a.cate)),
 		...takeLatest((a) => a.cate === "Stiri nationale si internationale"),
 		...takeLatest((a) => a.isPromo),
 	];

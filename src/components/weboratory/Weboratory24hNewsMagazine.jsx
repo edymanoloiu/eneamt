@@ -102,7 +102,7 @@ const Weboratory24hNewsMagazine = ({ localPosts, culturePosts, nationalPosts, si
 		return true;
 	});
 	const localCity = sortPostsByDate(
-		dedupedLocal.filter((p) => p.isPromo || isLocalNewsCate(p.cate)),
+		dedupedLocal.filter((p) => p.isPromo || isLocalNewsCate(p.cate) || ["Știri locale", "Știri", "Actualitate", "Comunitate"].includes(p.cate)),
 	);
 	const evenimente = sortPostsByDate(
 		culturePosts.filter((p) => p.cate === "Evenimente si cultura"),

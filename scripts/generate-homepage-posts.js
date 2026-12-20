@@ -65,7 +65,7 @@ function pick(entry) {
 }
 
 function byDateDesc(a, b) {
-	return new Date(b.date) - new Date(a.date);
+	return (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0);
 }
 
 
@@ -107,7 +107,7 @@ function main() {
 	};
 
 	take((p) => p.cate === "Evenimente si cultura", PER_CATEGORY);
-	take((p) => isLocalNewsCate(p.cate), PER_CATEGORY);
+	take((p) => (isLocalNewsCate(p.cate) || ["Știri locale", "Știri", "Actualitate", "Comunitate"].includes(p.cate)), PER_CATEGORY);
 	take((p) => p.cate === "Stiri nationale si internationale", PER_CATEGORY);
 	take((p) => Boolean(p.isPromo), PROMO_LIMIT);
 
