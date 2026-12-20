@@ -9,9 +9,27 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 11:42:05 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 10:48:25 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Concert de Crăciun la Cinema Mon Amour: ediția a XVI-a „Sărbători de Poveste”]]></title>
+            <description><![CDATA[Pe 20 decembrie, de la 18:00, Ansamblul Codrii Neamțului aduce la Piatra Neamț colinde și dansuri populare.]]></description>
+            <link>https://eneamt.ro/post/cinema-mon-amour-sarbatori-de-poveste-editia-16-20-decembrie</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/cinema-mon-amour-sarbatori-de-poveste-editia-16-20-decembrie</guid>
+            <category><![CDATA[Azi in Piatra Neamt]]></category>
+            <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/cinema-mon-amour-sarbatori-de-poveste-editia-16-20-decembrie.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Evenimente și incidente în județul Neamț pe 19 decembrie 2026]]></title>
+            <description><![CDATA[Ieri, 19 decembrie 2026, județul Neamț a fost scena unor incidente și activități notabile, inclusiv un incendiu în Roznov și o atenționare meteo pentru ceață densă. Detalii despre aceste evenimente și altele, în continuare.]]></description>
+            <link>https://eneamt.ro/post/evenimente-si-incidente-in-judetul-neamt-pe-19-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/evenimente-si-incidente-in-judetul-neamt-pe-19-decembrie-2026</guid>
+            <category><![CDATA[Azi in Piatra Neamt]]></category>
+            <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[CautiMasina.ro separă publicația auto de aplicația de căutare]]></title>
             <description><![CDATA[Știrile, testele și ghidurile rămân pe CautiMasina.ro. Cercetarea personalizată a ofertelor auto este disponibilă în aplicația separată.]]></description>
@@ -181,26 +199,6 @@
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop azi – previziuni zilnice pentru toate zodiile – 11 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 11 decembrie 2026 Berbec General: Astăzi este util să vă concentrați pe priorități concrete; estimare pe baza dinamismului zilei indică că o decizie practică va produce efecte vizibile pe termen scurt. Dragoste: În plan sentimental, abordările directe funcționează mai bine decât sugestiile vagi; evitați promisiunile pe termen lung fără discuții clare. Bani:]]></description>
-            <link>https://eneamt.ro/post/horoscop-azi-previziuni-zilnice-pentru-toate-zodiile-11-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/horoscop-azi-previziuni-zilnice-pentru-toate-zodiile-11-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscopul zilei: ce îți rezervă astrele azi, în funcție de zodie – 11 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 11 decembrie 2026 Berbec General: Ziua aduce claritate în priorități: este un moment potrivit pentru a revizui sarcinile neterminate și a stabili pași practici. Observațiile astrologice arată o nevoie de disciplină mai mult decât de impulsivitate; abordați proiectele cu pași mărunți și termene realiste. Evitați deciziile luate sub presiune imediată; luați timp]]></description>
-            <link>https://eneamt.ro/post/horoscopul-zilei-ce-iti-rezerva-astrele-azi-in-functie-de-zodie-11-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/horoscopul-zilei-ce-iti-rezerva-astrele-azi-in-functie-de-zodie-11-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
