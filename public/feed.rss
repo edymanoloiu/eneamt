@@ -9,9 +9,20 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 10:48:25 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 09:15:12 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Șofer oprit după urmărire la Dămuc; alte două dosare pentru alcool în Neamț]]></title>
+            <description><![CDATA[În 20 decembrie, polițiștii au raportat valori ale etilotestului de 0,77 mg/l la Dămuc, 0,59 mg/l la Bicaz Chei și 0,52 mg/l în Piatra-Neamț. Tot atunci, doi oameni au fost răniți în accidente separate.]]></description>
+            <link>https://eneamt.ro/post/damuc-bicaz-chei-piatra-neamt-soferi-alcool-20-decembrie</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/damuc-bicaz-chei-piatra-neamt-soferi-alcool-20-decembrie</guid>
+            <category><![CDATA[Dămuc]]></category>
+            <category><![CDATA[Bicaz Chei]]></category>
+            <category><![CDATA[IPJ Neamț]]></category>
+            <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/damuc-bicaz-chei-piatra-neamt-soferi-alcool-20-decembrie.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Concert de Crăciun la Cinema Mon Amour: ediția a XVI-a „Sărbători de Poveste”]]></title>
             <description><![CDATA[Pe 20 decembrie, de la 18:00, Ansamblul Codrii Neamțului aduce la Piatra Neamț colinde și dansuri populare.]]></description>
@@ -189,15 +200,6 @@
             <guid isPermaLink="true">https://eneamt.ro/post/evenimentele-zilei-de-11-decembrie-2026-in-judetul-neamt</guid>
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele din județul Neamț pe 10 decembrie 2026]]></title>
-            <description><![CDATA[Pe 10 decembrie 2026, județul Neamț a fost scena unor exerciții de urgență, accidente rutiere și dezvoltări importante în infrastructură. Activitățile au inclus o ședință a Consiliului Județean și o atenționare meteorologică pentru zonele montane.]]></description>
-            <link>https://eneamt.ro/post/evenimentele-din-judetul-neamt-pe-10-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/evenimentele-din-judetul-neamt-pe-10-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
