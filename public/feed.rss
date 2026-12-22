@@ -9,9 +9,18 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 02:07:37 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 10:58:29 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Cultura și Tradiții în Piatra Neamț pe 22 Decembrie 2026]]></title>
+            <description><![CDATA[Pe 22 decembrie 2026, Piatra Neamț oferă o gamă diversificată de evenimente culturale ce celebrează tradițiile de iarnă. De la colinde la târguri, orașul se transformă într-o destinație de sărbătoare.]]></description>
+            <link>https://eneamt.ro/post/cultura-si-traditii-in-piatra-neamt-pe-22-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/cultura-si-traditii-in-piatra-neamt-pe-22-decembrie-2026</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Renault 4 E-Tech electric pe stoc: ce verifici la baterie, încărcare și predare]]></title>
             <description><![CDATA[Renault 4 E-Tech electric are trei baterii și puteri de încărcare diferite. Pentru o unitate pe stoc, cere VIN-ul, bateria, echiparea și predarea în scris.]]></description>
@@ -22,6 +31,16 @@
             <category><![CDATA[electrice]]></category>
             <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/masinipestoc-stoc-22-decembrie-2026.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Zece transporturi de lemn verificate în Neamț, 116 contravenții constatate]]></title>
+            <description><![CDATA[Poliția și Direcția Silvică au controlat și două firme și doi transportatori neprofesioniști; circa 196,7 m³ au fost vizați de măsuri.]]></description>
+            <link>https://eneamt.ro/post/verificari-transport-lemn-neamt-16-19-decembrie</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/verificari-transport-lemn-neamt-16-19-decembrie</guid>
+            <category><![CDATA[eneamt]]></category>
+            <category><![CDATA[neamt]]></category>
+            <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/verificari-transport-lemn-neamt-16-19-decembrie.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Șofer oprit după urmărire la Dămuc; alte două dosare pentru alcool în Neamț]]></title>
@@ -184,25 +203,6 @@
             <category><![CDATA[Energie]]></category>
             <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/neamt-intreruperi-curent-bargaoani-bicaz-targu-neamt-decembrie.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Arest preventiv după accidentul mortal din Târgu-Neamț: doi pietoni loviți pe strada Castanilor]]></title>
-            <description><![CDATA[Un bărbat de 29 de ani a murit, iar celălalt a ajuns la spital. IPJ Neamț spune că șoferul bănuit a plecat de la locul accidentului și a fost identificat ulterior.]]></description>
-            <link>https://eneamt.ro/post/targu-neamt-pieton-mort-sofer-arestat-castanilor-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/targu-neamt-pieton-mort-sofer-arestat-castanilor-decembrie-2026</guid>
-            <category><![CDATA[Știri locale]]></category>
-            <category><![CDATA[Accident rutier]]></category>
-            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/targu-neamt-pieton-mort-sofer-arestat-castanilor-decembrie-2026.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Un bărbat din Bicaz a murit pe un drum forestier din apropierea satului Dreptu]]></title>
-            <description><![CDATA[Incidentul a fost semnalat vineri în punctul Preluca. Poliția a deschis un dosar pentru a stabili împrejurările.]]></description>
-            <link>https://eneamt.ro/post/bicaz-muncitor-decedat-drum-forestier-dreptu</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/bicaz-muncitor-decedat-drum-forestier-dreptu</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/bicaz-muncitor-decedat-drum-forestier-dreptu.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
