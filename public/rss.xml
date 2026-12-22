@@ -9,7 +9,7 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 10:58:29 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 18:06:32 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -22,6 +22,16 @@
             <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
+            <title><![CDATA[Vânători-Neamț, Răucești și alte trei comune rămân temporar fără apă]]></title>
+            <description><![CDATA[Apa Serv a anunțat o oprire de aproape 23 de ore pentru refacerea rezervelor după avarii la aducțiunea Preutești.]]></description>
+            <link>https://eneamt.ro/post/intrerupere-apa-targu-neamt-cinci-comune-22-23-decembrie</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/intrerupere-apa-targu-neamt-cinci-comune-22-23-decembrie</guid>
+            <category><![CDATA[eneamt]]></category>
+            <category><![CDATA[apa]]></category>
+            <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/intrerupere-apa-targu-neamt-cinci-comune-22-23-decembrie.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
             <title><![CDATA[Renault 4 E-Tech electric pe stoc: ce verifici la baterie, încărcare și predare]]></title>
             <description><![CDATA[Renault 4 E-Tech electric are trei baterii și puteri de încărcare diferite. Pentru o unitate pe stoc, cere VIN-ul, bateria, echiparea și predarea în scris.]]></description>
             <link>https://eneamt.ro/post/renault-4-e-tech-electric-pe-stoc-baterie-incarcare-predare</link>
@@ -31,6 +41,15 @@
             <category><![CDATA[electrice]]></category>
             <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/masinipestoc-stoc-22-decembrie-2026.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Sărbători de iarnă în Piatra Neamț: evenimente culturale pe 22 decembrie 2026]]></title>
+            <description><![CDATA[Pe 22 decembrie 2026, Piatra Neamț aduce laolaltă o serie de evenimente culturale menite să îmbogățească atmosfera festivă. De la colinde la târguri de Crăciun, descoperiți ce oferă orașul în această perioadă magică.]]></description>
+            <link>https://eneamt.ro/post/sarbatori-de-iarna-in-piatra-neamt-evenimente-culturale-pe-22-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/sarbatori-de-iarna-in-piatra-neamt-evenimente-culturale-pe-22-decembrie-2026</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Zece transporturi de lemn verificate în Neamț, 116 contravenții constatate]]></title>
@@ -184,25 +203,6 @@
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Întrerupere programată de electricitate în Dumbrava Roșie, pe 15 decembrie]]></title>
-            <description><![CDATA[Lucrările la instalațiile electrice vor afecta zona PT 2 între orele 09:00 și 16:00, potrivit anunțului publicat de primărie.]]></description>
-            <link>https://eneamt.ro/post/intrerupere-electricitate-dumbrava-rosie-15-decembrie</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/intrerupere-electricitate-dumbrava-rosie-15-decembrie</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/intrerupere-electricitate-dumbrava-rosie-15-decembrie.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Întreruperi de curent în Neamț. Programul din Bârgăuani și zonele Bicaz și Târgu Neamț]]></title>
-            <description><![CDATA[Intervențiile în aria PT 1 Hârtop sunt prevăzute pentru marți și miercuri. Alte lucrări sunt anunțate până vineri, 18 decembrie.]]></description>
-            <link>https://eneamt.ro/post/neamt-intreruperi-curent-bargaoani-bicaz-targu-neamt-decembrie</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/neamt-intreruperi-curent-bargaoani-bicaz-targu-neamt-decembrie</guid>
-            <category><![CDATA[Neamț]]></category>
-            <category><![CDATA[Energie]]></category>
-            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/neamt-intreruperi-curent-bargaoani-bicaz-targu-neamt-decembrie.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
