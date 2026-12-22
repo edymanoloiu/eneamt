@@ -9,9 +9,20 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 09:15:12 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 02:07:37 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Renault 4 E-Tech electric pe stoc: ce verifici la baterie, încărcare și predare]]></title>
+            <description><![CDATA[Renault 4 E-Tech electric are trei baterii și puteri de încărcare diferite. Pentru o unitate pe stoc, cere VIN-ul, bateria, echiparea și predarea în scris.]]></description>
+            <link>https://eneamt.ro/post/renault-4-e-tech-electric-pe-stoc-baterie-incarcare-predare</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/renault-4-e-tech-electric-pe-stoc-baterie-incarcare-predare</guid>
+            <category><![CDATA[auto]]></category>
+            <category><![CDATA[masini noi]]></category>
+            <category><![CDATA[electrice]]></category>
+            <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/masinipestoc-stoc-22-decembrie-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Șofer oprit după urmărire la Dămuc; alte două dosare pentru alcool în Neamț]]></title>
             <description><![CDATA[În 20 decembrie, polițiștii au raportat valori ale etilotestului de 0,77 mg/l la Dămuc, 0,59 mg/l la Bicaz Chei și 0,52 mg/l în Piatra-Neamț. Tot atunci, doi oameni au fost răniți în accidente separate.]]></description>
@@ -192,15 +203,6 @@
             <category><![CDATA[Azi in Piatra Neamt]]></category>
             <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/bicaz-muncitor-decedat-drum-forestier-dreptu.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele zilei de 11 decembrie 2026 în județul Neamț]]></title>
-            <description><![CDATA[Pe 11 decembrie 2026, județul Neamț a fost scena unor evenimente importante, de la accidente rutiere până la realizări remarcabile în turism și educație. Iată cele mai relevante știri din acea zi în localitățile din zonă.]]></description>
-            <link>https://eneamt.ro/post/evenimentele-zilei-de-11-decembrie-2026-in-judetul-neamt</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/evenimentele-zilei-de-11-decembrie-2026-in-judetul-neamt</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
