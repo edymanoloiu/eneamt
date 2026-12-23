@@ -9,9 +9,29 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 18:06:32 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 14:34:54 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Colectarea selectivă din Bicaz: ridicările de vineri se fac joia în cele două săptămâni de sărbători]]></title>
+            <description><![CDATA[Primăria Bicaz anunță două modificări pentru case: colectarea din 25 decembrie trece pe 24 decembrie, iar cea din 1 ianuarie pe 31 decembrie.]]></description>
+            <link>https://eneamt.ro/post/bicaz-colectare-selectiva-ajun-craciun-revelion-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/bicaz-colectare-selectiva-ajun-craciun-revelion-2026</guid>
+            <category><![CDATA[Bicaz]]></category>
+            <category><![CDATA[salubritate]]></category>
+            <category><![CDATA[Neamț]]></category>
+            <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/bicaz-colectare-selectiva-ajun-craciun-revelion-2026.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Evenimente Culturale de Top în Piatra Neamț - 23 Decembrie 2026]]></title>
+            <description><![CDATA[Pe 23 decembrie 2026, Piatra Neamț se transformă într-un hub cultural, cu evenimente diverse care celebrează atmosfera festivă a iernii. Află ce activități te așteaptă în oraș!]]></description>
+            <link>https://eneamt.ro/post/evenimente-culturale-de-top-in-piatra-neamt-23-decembrie-2026</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/evenimente-culturale-de-top-in-piatra-neamt-23-decembrie-2026</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Cultura și Tradiții în Piatra Neamț pe 22 Decembrie 2026]]></title>
             <description><![CDATA[Pe 22 decembrie 2026, Piatra Neamț oferă o gamă diversificată de evenimente culturale ce celebrează tradițiile de iarnă. De la colinde la târguri, orașul se transformă într-o destinație de sărbătoare.]]></description>
@@ -185,24 +205,6 @@
             <category><![CDATA[Știri locale]]></category>
             <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/bicaz-proiect-impozite-locale-2027-opinii-pana-28-decembrie.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Trei comune de pe Bistrița au testat răspunsul la un posibil zăpor]]></title>
-            <description><![CDATA[Poiana Teiului, Farcașa și Borca au participat la un exercițiu ISU de alarmare și evacuare. Nu a fost anunțată o inundație efectivă.]]></description>
-            <link>https://eneamt.ro/post/exercitiu-zapor-bistrita-poiana-teiului-farcasa-borca-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/exercitiu-zapor-bistrita-poiana-teiului-farcasa-borca-2026</guid>
-            <category><![CDATA[Știri locale]]></category>
-            <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/exercitiu-zapor-bistrita-poiana-teiului-farcasa-borca-2026.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele din județul Neamț pe 12 decembrie 2026]]></title>
-            <description><![CDATA[Pe 12 decembrie 2026, județul Neamț a fost scena unor evenimente semnificative, incluzând accidente rutiere, inițiative în educație și sănătate, precum și evoluții în economia locală. Iată un rezumat al principalelor știri din zonă.]]></description>
-            <link>https://eneamt.ro/post/evenimentele-din-judetul-neamt-pe-12-decembrie-2026</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/evenimentele-din-judetul-neamt-pe-12-decembrie-2026</guid>
-            <category><![CDATA[Azi in Piatra Neamt]]></category>
-            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Zona_veche_Piatra_Neam%C5%A3.jpg/1200px-Zona_veche_Piatra_Neam%C5%A3.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
