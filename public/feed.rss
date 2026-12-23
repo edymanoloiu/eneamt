@@ -9,7 +9,7 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 14:34:54 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 20:18:22 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -31,6 +31,17 @@
             <category><![CDATA[Evenimente si cultura]]></category>
             <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Când este deschis Shopping City Piatra Neamț de sărbători? Orarul pe zile]]></title>
+            <description><![CDATA[Orele galeriei Shopping City Piatra Neamț pentru 24–26 și 31 decembrie 2026, 1–2 ianuarie 2027, plus excepțiile importante.]]></description>
+            <link>https://eneamt.ro/post/orar-shopping-city-piatra-neamt-craciun-revelion-2026-2027</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/orar-shopping-city-piatra-neamt-craciun-revelion-2026-2027</guid>
+            <category><![CDATA[Piatra Neamț]]></category>
+            <category><![CDATA[Shopping City Piatra Neamț]]></category>
+            <category><![CDATA[Program de sărbători]]></category>
+            <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/orar-shopping-city-piatra-neamt-craciun-revelion-2026-2027.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Cultura și Tradiții în Piatra Neamț pe 22 Decembrie 2026]]></title>
@@ -196,15 +207,6 @@
             <category><![CDATA[Știri locale]]></category>
             <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/agapia-incendiu-locuinta-varatec-victima-2026.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Bicaz primește opinii despre proiectul impozitelor locale din 2027]]></title>
-            <description><![CDATA[Consultarea se desfășoară între 16 și 28 decembrie; primăria a publicat proiectul și modalitățile de trimitere a propunerilor.]]></description>
-            <link>https://eneamt.ro/post/bicaz-proiect-impozite-locale-2027-opinii-pana-28-decembrie</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/bicaz-proiect-impozite-locale-2027-opinii-pana-28-decembrie</guid>
-            <category><![CDATA[Știri locale]]></category>
-            <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/bicaz-proiect-impozite-locale-2027-opinii-pana-28-decembrie.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
