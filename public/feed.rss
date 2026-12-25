@@ -9,9 +9,19 @@
             <link>https://eneamt.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 20:57:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 20:32:48 GMT</lastBuildDate>
         <atom:link href="https://eneamt.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Transportul gratuit al elevilor din Piatra-Neamț: primăria propune schimbarea regulamentului]]></title>
+            <description><![CDATA[Un proiect afișat pe 23 decembrie urmărește modificarea procedurii pentru gratuitatea elevilor la transportul public local.]]></description>
+            <link>https://eneamt.ro/post/proiect-transport-gratuit-elevi-piatra-neamt-23-decembrie</link>
+            <guid isPermaLink="true">https://eneamt.ro/post/proiect-transport-gratuit-elevi-piatra-neamt-23-decembrie</guid>
+            <category><![CDATA[Neamt]]></category>
+            <category><![CDATA[local]]></category>
+            <pubDate>Thu, 24 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/proiect-transport-gratuit-elevi-piatra-neamt-23-decembrie.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Program special la Starea Civilă Horia pentru decese, între 24 decembrie și 3 ianuarie]]></title>
             <description><![CDATA[Primăria a publicat două intervale de contact și lista documentelor originale necesare la înregistrare.]]></description>
@@ -200,15 +210,6 @@
             <category><![CDATA[siguranță montană]]></category>
             <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/rute-ceahlau-cabana-dochia-restrictii-iarna-2026.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Trecerile de pietoni de pe drumurile județene Neamț ar putea primi avertizare suplimentară]]></title>
-            <description><![CDATA[Proiectul din agenda CJ din 17 decembrie se află la etapa documentelor de fundamentare, înaintea lucrărilor.]]></description>
-            <link>https://eneamt.ro/post/treceri-pietoni-neamt-avertizare-luminoasa-proiect-cj</link>
-            <guid isPermaLink="true">https://eneamt.ro/post/treceri-pietoni-neamt-avertizare-luminoasa-proiect-cj</guid>
-            <category><![CDATA[Știri locale]]></category>
-            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/treceri-pietoni-neamt-avertizare-luminoasa-proiect-cj.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
